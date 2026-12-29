@@ -5,7 +5,7 @@
 {% include seo.html %}
 {% include seo-extra.html %}
 
-<link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
+<link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ site.baseurl }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
 
 <!-- http://t.co/dKP3o1e -->
 <meta name="HandheldFriendly" content="True">
@@ -16,12 +16,11 @@
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
   (function() {
     var root = document.documentElement;
-    var storedTheme = localStorage.getItem('site-theme');
-    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    var theme = storedTheme || (prefersDark ? 'dark' : 'light');
-    var storedAccent = localStorage.getItem('site-accent') || 'coral';
+    var storedTheme = localStorage.getItem('site-theme-v2');
+    var theme = storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : 'light';
+    var storedAccent = localStorage.getItem('site-accent-v2') || 'editorial';
     var storedCustomAccent = localStorage.getItem('site-custom-accent') || '#4d6fa3';
-    var allowedAccents = ['coral', 'blue', 'teal', 'violet', 'forest', 'indigo', 'rose', 'amber', 'custom'];
+    var allowedAccents = ['editorial', 'coral', 'blue', 'teal', 'violet', 'forest', 'indigo', 'rose', 'amber', 'custom'];
 
     function isHexColor(value) {
       return /^#[0-9a-f]{6}$/i.test(value || '');
@@ -97,8 +96,8 @@
       return true;
     }
 
-    var accent = allowedAccents.indexOf(storedAccent) > -1 ? storedAccent : 'coral';
-    if (accent === 'custom' && !applyCustomAccent(storedCustomAccent)) accent = 'coral';
+    var accent = allowedAccents.indexOf(storedAccent) > -1 ? storedAccent : 'editorial';
+    if (accent === 'custom' && !applyCustomAccent(storedCustomAccent)) accent = 'editorial';
     root.setAttribute('data-theme', theme);
     root.setAttribute('data-accent', accent);
   })();
@@ -106,12 +105,12 @@
 
 <!-- For all browsers -->
 {% assign asset_version = site.asset_version | default: "1" %}
-<link rel="stylesheet" href="{{ base_path }}/assets/css/main.css?v={{ asset_version }}">
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css?v={{ asset_version }}">
 {% if page.stylesheets %}
   {% for stylesheet in page.stylesheets %}
-    <link rel="stylesheet" href="{{ stylesheet | prepend: base_path }}?v={{ asset_version }}">
+    <link rel="stylesheet" href="{{ stylesheet | prepend: site.baseurl }}?v={{ asset_version }}">
   {% endfor %}
 {% endif %}
-<link rel="stylesheet" href="{{ base_path }}/assets/css/theme-toggle.css?v={{ asset_version }}">
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/theme-toggle.css?v={{ asset_version }}">
 
 <meta http-equiv="cleartype" content="on">

@@ -1,7 +1,6 @@
-<script src="{{ base_path }}/assets/js/main.min.js?v={{ site.asset_version | default: "1" }}"></script>
 <script>
 (function() {
-  var allowedAccents = ['coral', 'blue', 'teal', 'violet', 'forest', 'indigo', 'rose', 'amber', 'custom'];
+  var allowedAccents = ['editorial', 'coral', 'blue', 'teal', 'violet', 'forest', 'indigo', 'rose', 'amber', 'custom'];
   var defaultCustomAccent = '#4d6fa3';
   var customAccentProperties = [
     '--site-accent',
@@ -113,16 +112,18 @@
   }
 
   function getAccent() {
-    var accent = document.documentElement.getAttribute('data-accent') || 'coral';
+    var accent = document.documentElement.getAttribute('data-accent') || 'editorial';
     if (accent === 'custom') {
-      return isHexColor(localStorage.getItem('site-custom-accent')) ? 'custom' : 'coral';
+      return isHexColor(localStorage.getItem('site-custom-accent')) ? 'custom' : 'editorial';
     }
-    return allowedAccents.indexOf(accent) > -1 ? accent : 'coral';
+    return allowedAccents.indexOf(accent) > -1 ? accent : 'editorial';
   }
 
-  function setTheme(theme) {
+  function setTheme(theme, persist) {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('site-theme', theme);
+    if (persist) {
+      localStorage.setItem('site-theme-v2', theme);
+    }
     document.querySelectorAll('.theme-toggle').forEach(function(button) {
       var isDark = theme === 'dark';
       button.setAttribute('aria-pressed', isDark ? 'true' : 'false');
@@ -130,16 +131,18 @@
     });
   }
 
-  function setAccent(accent, customColor) {
-    var nextAccent = allowedAccents.indexOf(accent) > -1 ? accent : 'coral';
+  function setAccent(accent, customColor, persist) {
+    var nextAccent = allowedAccents.indexOf(accent) > -1 ? accent : 'editorial';
     var activeCustomColor = customAccentColor();
 
     if (nextAccent === 'custom') {
       activeCustomColor = isHexColor(customColor) ? customColor : activeCustomColor;
       if (applyCustomAccent(activeCustomColor)) {
-        localStorage.setItem('site-custom-accent', activeCustomColor);
+        if (persist) {
+          localStorage.setItem('site-custom-accent', activeCustomColor);
+        }
       } else {
-        nextAccent = 'coral';
+        nextAccent = 'editorial';
         clearCustomAccentVars();
       }
     } else {
@@ -147,7 +150,9 @@
     }
 
     document.documentElement.setAttribute('data-accent', nextAccent);
-    localStorage.setItem('site-accent', nextAccent);
+    if (persist) {
+      localStorage.setItem('site-accent-v2', nextAccent);
+    }
     document.querySelectorAll('.accent-picker__swatch').forEach(function(button) {
       var selected = button.getAttribute('data-accent-value') === nextAccent;
       button.setAttribute('aria-checked', selected ? 'true' : 'false');
@@ -354,8 +359,10 @@
 
     function updateButtonState() {
       var hiddenCount = hiddenNavItems().length;
+      var hasOverflow = hiddenCount > 0 || window.innerWidth <= 768;
       button.setAttribute('count', hiddenCount);
-      if (hiddenCount > 0 || window.innerWidth <= 768) {
+      nav.classList.toggle('has-overflow', hasOverflow);
+      if (hasOverflow) {
         button.classList.remove('hidden');
       } else {
         button.classList.add('hidden');
@@ -430,6 +437,72 @@
     }
   }
 
+  function initFigureLightbox() {
+    var dialog = document.getElementById('figure-lightbox');
+    if (!dialog) return;
+
+    var imgEl = document.getElementById('figure-lightbox-img');
+    var titleEl = document.getElementById('figure-lightbox-title');
+    var captionEl = document.getElementById('figure-lightbox-caption');
+    var closeBtn = dialog.querySelector('.figure-lightbox__close');
+    var zoomLabel = isChinesePage() ? '点击放大' : 'Expand';
+
+    function closeLightbox() {
+      if (typeof dialog.close === 'function' && dialog.open) {
+        dialog.close();
+      } else {
+        dialog.removeAttribute('open');
+      }
+    }
+
+    function openLightbox(img, cardTitle) {
+      if (!img || !imgEl) return;
+      imgEl.src = img.currentSrc || img.getAttribute('src') || '';
+      imgEl.alt = img.getAttribute('alt') || cardTitle || '';
+      if (titleEl) titleEl.textContent = cardTitle || img.getAttribute('alt') || '';
+      if (captionEl) captionEl.textContent = img.getAttribute('alt') || '';
+      if (typeof dialog.showModal === 'function') {
+        if (!dialog.open) dialog.showModal();
+      } else {
+        dialog.setAttribute('open', '');
+      }
+    }
+
+    document.querySelectorAll('.pub-card-media').forEach(function(media) {
+      var img = media.querySelector('img');
+      if (!img) return;
+      var card = media.closest('.publication-card, .project-card');
+      var titleNode = card ? card.querySelector('.pub-card-title, .project-card-title, .pub-card-content > strong') : null;
+      var cardTitle = titleNode ? titleNode.textContent.trim() : (img.getAttribute('alt') || '');
+
+      media.classList.add('is-zoomable');
+      media.setAttribute('role', 'button');
+      media.setAttribute('tabindex', '0');
+      media.setAttribute('aria-label', (isChinesePage() ? '放大查看图片：' : 'Inspect figure: ') + (cardTitle || 'Figure'));
+      media.setAttribute('data-zoom-label', zoomLabel);
+
+      media.addEventListener('click', function() {
+        openLightbox(media.querySelector('img') || img, cardTitle);
+      });
+      media.addEventListener('keydown', function(event) {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openLightbox(media.querySelector('img') || img, cardTitle);
+        }
+      });
+    });
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', closeLightbox);
+    }
+
+    dialog.addEventListener('click', function(event) {
+      if (event.target === dialog) {
+        closeLightbox();
+      }
+    });
+  }
+
   function init() {
     document.querySelectorAll('.author__urls-wrapper').forEach(function(wrapper) {
       var button = wrapper.querySelector('button');
@@ -443,16 +516,17 @@
       });
     });
 
-    setTheme(getTheme());
-    setAccent(getAccent());
+    setTheme(getTheme(), false);
+    setAccent(getAccent(), null, false);
     initBibCopy();
     initMastheadFit();
+    initFigureLightbox();
 
     document.querySelectorAll('.theme-toggle').forEach(function(button) {
       function toggleTheme(event) {
         event.preventDefault();
         event.stopPropagation();
-        setTheme(getTheme() === 'dark' ? 'light' : 'dark');
+        setTheme(getTheme() === 'dark' ? 'light' : 'dark', true);
       }
 
       button.addEventListener('click', toggleTheme);
@@ -490,7 +564,7 @@
         button.addEventListener('click', function(event) {
           event.preventDefault();
           event.stopPropagation();
-          setAccent(button.getAttribute('data-accent-value'));
+          setAccent(button.getAttribute('data-accent-value'), null, true);
           closeAll();
         });
       });
@@ -511,12 +585,12 @@
 
         input.addEventListener('input', function(event) {
           event.stopPropagation();
-          setAccent('custom', input.value);
+          setAccent('custom', input.value, true);
         });
 
         input.addEventListener('change', function(event) {
           event.stopPropagation();
-          setAccent('custom', input.value);
+          setAccent('custom', input.value, true);
         });
       });
     });

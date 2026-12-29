@@ -1,16 +1,16 @@
 locale                   : "en-US"
 title                    : "Jiankang Zheng"
 title_separator          : "-"
-name                     : "Jiankang Zheng 郑健康"
-description              : &description "Academic homepage of Jiankang Zheng (郑健康), M.S. student at CQUPT working on Video Anomaly Understanding, Multimodal Large Models, Agents, and Embodied AI."
+name                     : "Jiankang Zheng"
+description              : &description "Academic homepage of Jiankang Zheng (郑健康), M.S. student at CQUPT working on Video Anomaly Understanding, Multimodal Large Models, and Hyperspectral Novel View Synthesis."
 url                      : "https://lemonzjk.github.io"
 baseurl                  : ""
 repository               : "lemonzjk/lemonzjk.github.io"
-asset_version            : "20260720-news-dates"
+asset_version            : "20261229-cv-v013b"
 
 author:
   avatar           : "/assets/avatar-ai-selected.png"
-  name             : "Jiankang Zheng 郑健康"
+  name             : "Jiankang Zheng"
   name_zh          : "郑健康"
   pronouns         : "M.S. Student"
   pronouns_zh      : "硕士研究生"
@@ -23,7 +23,7 @@ author:
   employer_full    : "Chongqing University of Posts and Telecommunications"
   employer_full_zh : "重庆邮电大学"
   employer_url     : "https://www.cqupt.edu.cn/"
-  uri              : "https://blog.csdn.net/lemonzjk"
+  uri              :
   email            : "gentlebrozjk@gmail.com"
   wechat           : "18974630774"
   cv               : "/cv/"
@@ -82,7 +82,6 @@ social:
   name                   : "Jiankang Zheng 郑健康"
   links:
     - "https://scholar.google.com/citations?user=ntH6xVMAAAAJ"
-    - "https://blog.csdn.net/lemonzjk"
     - "https://github.com/lemonzjk"
 
 analytics:

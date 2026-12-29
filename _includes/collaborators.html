@@ -1,0 +1,41 @@
+{% assign page_lang = page.lang | default: site.locale %}
+{% assign is_zh = false %}
+{% if page_lang contains "zh" %}
+  {% assign is_zh = true %}
+{% endif %}
+
+<section class="collaborators-card" aria-label="{% if is_zh %}合作关系{% else %}Collaborators{% endif %}">
+  <h3 class="collaborators-card__title">{% if is_zh %}合作关系{% else %}Collaborators{% endif %}</h3>
+  <ul class="collab-list">
+    <li>
+      <a class="collab-item" href="{% if is_zh %}https://faculty.xidian.edu.cn/GXB/zh_CN/index.htm{% else %}https://faculty.xidian.edu.cn/GXB/en/index.htm{% endif %}" target="_blank" rel="noopener">
+        <img class="collab-avatar" src="{{ site.baseurl }}/assets/collaborators/xinbo-gao.jpg" alt="{% if is_zh %}高新波{% else %}Xinbo Gao{% endif %}" loading="lazy" decoding="async">
+        <span class="collab-info">
+          <span class="collab-name">{% if is_zh %}高新波{% else %}Xinbo Gao{% endif %}</span>
+          <span class="collab-role">{% if is_zh %}教授 · 团队负责人{% else %}Prof. · Team Leader{% endif %}</span>
+        </span>
+        <span class="collab-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+    <li>
+      <a class="collab-item" href="{% if is_zh %}https://faculty.cqupt.edu.cn/lengjiaxu/zh_CN/index.htm{% else %}https://faculty.cqupt.edu.cn/lengjiaxu/en/index.htm{% endif %}" target="_blank" rel="noopener">
+        <img class="collab-avatar" src="{{ site.baseurl }}/assets/collaborators/jiaxu-leng.jpg" alt="{% if is_zh %}冷佳旭{% else %}Jiaxu Leng{% endif %}" loading="lazy" decoding="async">
+        <span class="collab-info">
+          <span class="collab-name">{% if is_zh %}冷佳旭{% else %}Jiaxu Leng{% endif %}</span>
+          <span class="collab-role">{% if is_zh %}副教授 · 指导教师{% else %}Assoc. Prof. · Advisor{% endif %}</span>
+        </span>
+        <span class="collab-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+    <li>
+      <a class="collab-item" href="https://2-mo.github.io/" target="_blank" rel="noopener">
+        <img class="collab-avatar" src="{{ site.baseurl }}/assets/collaborators/mengjingcheng-mo.webp" alt="{% if is_zh %}莫梦竟成{% else %}Mengjingcheng Mo{% endif %}" loading="lazy" decoding="async">
+        <span class="collab-info">
+          <span class="collab-name">{% if is_zh %}莫梦竟成{% else %}Mengjingcheng Mo{% endif %}</span>
+          <span class="collab-role">{% if is_zh %}博士生 · 指导师兄{% else %}Ph.D. Candidate · Mentor{% endif %}</span>
+        </span>
+        <span class="collab-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  </ul>
+</section>

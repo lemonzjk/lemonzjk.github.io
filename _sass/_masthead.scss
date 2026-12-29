@@ -1,35 +1,50 @@
 /* ==========================================================================
-   MASTHEAD
+   FLOATING LIQUID GLASS MASTHEAD (macOS Tahoe)
    ========================================================================== */
 
 .masthead {
   position: fixed;
-  background: #FFFFFF;
-  border-bottom: 1px solid $border-color;
-  height: $masthead-height;
-  top: 0;
-  width: 100%;
-
+  top: 12px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: min(1360px, calc(100vw - 32px));
+  height: auto;
+  min-height: 54px;
+  border-radius: 999px;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.80) 0%, rgba(244, 247, 252, 0.66) 100%);
+  -webkit-backdrop-filter: blur(26px) saturate(195%);
+          backdrop-filter: blur(26px) saturate(195%);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
+    inset 0 -1px 0.5px rgba(15, 23, 42, 0.05),
+    0 12px 30px -12px rgba(15, 23, 42, 0.16),
+    0 2px 6px -2px rgba(15, 23, 42, 0.06),
+    0 0 0 1px rgba(15, 23, 42, 0.06);
   -webkit-animation: intro 0.3s both;
           animation: intro 0.3s both;
-  -webkit-animation-delay: 0.15s;
-          animation-delay: 0.15s;
-  z-index: 20;
+  -webkit-animation-delay: 0.08s;
+          animation-delay: 0.08s;
+  z-index: 25;
+
+  @media (prefers-reduced-transparency: reduce) {
+    background: #ffffff;
+    -webkit-backdrop-filter: none;
+            backdrop-filter: none;
+  }
 
   &__inner-wrap {
-    @include container;
-    @include clearfix;
-    padding: 1em 1em 1em;
-    font-family: $global-font-family;
-    font-size: 17px;
-    @include breakpoint($x-large) {
-      max-width: $x-large;
-    }
+    padding: 8px 10px 8px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Arial, "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    font-size: 13.5px;
+    max-width: none;
+    margin: 0;
 
     nav {
       align-items: center;
       display: flex;
-      gap: 0.8rem;
+      gap: 10px;
       min-width: 0;
       z-index: 10;
     }
@@ -49,19 +64,12 @@
 .masthead a:focus-visible,
 .masthead button:focus-visible,
 .masthead .theme-toggle:focus-visible {
-  border-radius: 8px;
-  outline: 2px solid rgba(#83a1c7, 0.62);
-  outline-offset: 3px;
-}
-
-.masthead .language-switch:focus-visible,
-.masthead .theme-toggle:focus-visible,
-.masthead .greedy-nav > button:focus-visible {
   border-radius: 999px;
+  outline: 2px solid rgba(59, 120, 189, 0.5);
+  outline-offset: 2px;
 }
 
 .masthead__menu {
-
   ul {
     margin: 0;
     padding: 0;
@@ -70,17 +78,32 @@
   }
 }
 
+.greedy-nav {
+  background: transparent;
+}
+
 .masthead__menu-item {
-  display: block;
+  display: flex;
+  align-items: center;
   list-style-type: none;
   white-space: nowrap;
 
   &--lg {
-    padding-right: 3em;
-    font-weight: 700;
+    margin-right: 12px;
+    padding-right: 16px;
+    border-right: 1px solid rgba(15, 23, 42, 0.09);
+    font-weight: 600;
     min-width: max-content;
-  }
 
+    a {
+      color: #161815;
+      font-family: "Times New Roman", Georgia, "Noto Serif SC", "Songti SC", serif;
+      font-size: 1.18rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      padding: 4px 2px;
+    }
+  }
 }
 
 .greedy-nav .visible-links .masthead__menu-item--lg,
@@ -102,27 +125,21 @@
   align-items: center;
   display: inline-flex;
   flex: 0 0 auto;
-  gap: 0.45rem;
+  gap: 7px;
   margin-left: auto;
   min-width: max-content;
-  padding-right: 3.3rem;
+  padding-right: 0;
+  transition: padding-right 0.15s ease;
+}
+
+.greedy-nav.has-overflow .masthead__tools {
+  padding-right: 3.15rem;
 }
 
 .greedy-nav .visible-links {
   flex: 0 1 auto;
   max-width: none;
   min-width: 0;
-}
-
-@media (max-width: 1180px) and (min-width: 769px) {
-  .masthead__menu-item--lg {
-    padding-right: 1.8em;
-  }
-
-  .masthead__inner-wrap {
-    padding-left: 0.85em;
-    padding-right: 0.85em;
-  }
 }
 
 .masthead__menu-item--mobile-static {
@@ -132,27 +149,27 @@
 .language-switch {
   display: inline-flex !important;
   align-items: center;
-  gap: 0.08rem;
+  gap: 2px;
   margin: 0 !important;
-  padding: 0.18rem !important;
-  border: 1px solid rgba(#ca6f6f, 0.28);
+  padding: 2.5px !important;
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 999px;
-  background: rgba(#ca6f6f, 0.06);
-  color: #6f767d !important;
-  font-size: 0.72em;
-  font-weight: 700;
+  background: rgba(232, 237, 244, 0.72);
+  color: #5b5f57 !important;
+  font-size: 11.5px;
+  font-weight: 600;
   line-height: 1;
   letter-spacing: 0;
-  box-shadow: inset 0 1px 0 rgba(#fff, 0.8);
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition: border-color 0.16s ease, background 0.16s ease;
 
   &:before {
     display: none !important;
   }
 
   &:hover {
-    border-color: rgba(#ca6f6f, 0.44);
-    background: rgba(#ca6f6f, 0.09);
-    color: #4f555b !important;
+    border-color: rgba(15, 23, 42, 0.15);
+    color: #161815 !important;
   }
 }
 
@@ -160,16 +177,17 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 2.1rem;
-  min-height: 1.55rem;
-  padding: 0 0.42rem;
+  min-width: 1.95rem;
+  min-height: 1.5rem;
+  padding: 0 0.44rem;
   border-radius: 999px;
+  transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
 }
 
 .language-switch__item.is-active {
-  background: #ca6f6f;
-  color: #fff;
-  box-shadow: 0 1px 4px rgba(#ca6f6f, 0.28);
+  background: #ffffff;
+  color: #161815;
+  box-shadow: 0 2px 6px -1px rgba(15, 23, 42, 0.16), inset 0 1px 0 #ffffff;
 }
 
 .theme-toggle {
@@ -177,20 +195,21 @@
   display: inline-grid !important;
   grid-template-columns: 1fr 1fr;
   align-items: center;
-  gap: 0.08rem;
+  gap: 2px;
   width: auto !important;
   height: auto !important;
-  min-height: 1.95rem;
+  min-height: 1.88rem;
   margin: 0 !important;
-  padding: 0.18rem !important;
-  border: 1px solid rgba(#64748b, 0.22) !important;
+  padding: 2.5px !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
   border-radius: 999px;
-  background: rgba(#64748b, 0.06) !important;
-  color: #6f767d !important;
+  background: rgba(232, 237, 244, 0.72) !important;
+  color: #5b5f57 !important;
   cursor: pointer;
   line-height: 1;
   text-decoration: none !important;
-  box-shadow: inset 0 1px 0 rgba(#fff, 0.8);
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition: border-color 0.16s ease, background 0.16s ease;
 
   &:before {
     display: none !important;
@@ -198,69 +217,79 @@
 }
 
 .theme-toggle:hover {
-  border-color: rgba(#ca6f6f, 0.34) !important;
-  background: rgba(#ca6f6f, 0.08) !important;
+  border-color: rgba(15, 23, 42, 0.15) !important;
 }
 
 .theme-toggle__icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 1.55rem;
-  min-height: 1.55rem;
+  min-width: 1.5rem;
+  min-height: 1.5rem;
   border-radius: 999px;
-  color: #8a929a;
+  color: #70756e;
+  transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
 }
 
 .theme-toggle__icon svg {
-  width: 1rem;
-  height: 1rem;
+  width: 0.92rem;
+  height: 0.92rem;
   fill: none;
   stroke: currentColor;
-  stroke-width: 2;
+  stroke-width: 1.9;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
-.theme-toggle--menu {
-  display: inline-grid !important;
-  grid-template-columns: auto auto auto;
-  justify-content: start;
-  width: auto !important;
-}
-
-.theme-toggle__menu-label {
-  align-items: center;
-  display: inline-flex;
-  min-height: 1.55rem;
-  padding: 0 0.32rem 0 0.12rem;
-  white-space: nowrap;
-}
-
 .theme-toggle:not(.is-dark) .theme-toggle__icon--sun,
 .theme-toggle.is-dark .theme-toggle__icon--moon {
-  background: #ca6f6f;
-  color: #fff;
-  box-shadow: 0 1px 4px rgba(#ca6f6f, 0.28);
+  background: #ffffff;
+  color: #161815;
+  box-shadow: 0 2px 6px -1px rgba(15, 23, 42, 0.16), inset 0 1px 0 #ffffff;
+}
+
+@media (max-width: 1180px) and (min-width: 769px) {
+  .masthead {
+    width: calc(100vw - 24px);
+  }
+
+  .masthead__inner-wrap {
+    padding: 7px 9px 7px 16px;
+  }
+
+  .masthead__menu-item--lg {
+    margin-right: 8px;
+    padding-right: 12px;
+  }
 }
 
 @media (max-width: 768px) {
+  .masthead {
+    top: 8px;
+    width: calc(100vw - 16px);
+    min-height: 48px;
+    border-radius: 22px;
+  }
+
   .masthead__inner-wrap {
-    padding: 0.72em 0.72em;
-    font-size: 16px;
+    padding: 6px 8px 6px 14px;
+    font-size: 13.5px;
 
     nav {
-      gap: 0.45rem;
+      gap: 6px;
     }
   }
 
   .masthead__menu-item--lg {
+    margin-right: 0;
     padding-right: 0;
+    border-right: 0;
   }
 
   .masthead__menu-item--lg a {
     display: block;
-    max-width: calc(100vw - 13.6rem);
+    font-size: 1.04rem;
+    max-width: calc(100vw - 12.6rem);
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -269,14 +298,6 @@
   .greedy-nav > button.hidden {
     display: block !important;
     visibility: visible !important;
-  }
-
-  .greedy-nav > button {
-    align-items: center;
-    display: inline-flex;
-    height: 2.6rem;
-    justify-content: center;
-    padding: 0 0.58rem;
   }
 
   .greedy-nav .visible-links {
@@ -290,41 +311,42 @@
     display: none !important;
   }
 
-  .masthead__tools {
-    gap: 0.35rem;
+  .masthead__tools,
+  .greedy-nav.has-overflow .masthead__tools {
+    gap: 5px;
     margin-left: 0;
-    padding-right: 3.15rem;
+    padding-right: 2.9rem;
   }
 
   .language-switch {
     display: inline-flex !important;
-    font-size: 0.68em;
+    font-size: 11px;
   }
 
   .language-switch__item {
-    min-height: 1.42rem;
-    min-width: 1.7rem;
-    padding: 0 0.3rem;
+    min-height: 1.38rem;
+    min-width: 1.65rem;
+    padding: 0 0.28rem;
   }
 
   .masthead__tools > .theme-toggle {
     display: inline-grid !important;
-    min-height: 1.82rem;
-    padding: 0.14rem !important;
+    min-height: 1.76rem;
+    padding: 2px !important;
   }
 
   .masthead__tools > .theme-toggle .theme-toggle__icon {
-    min-height: 1.42rem;
-    min-width: 1.42rem;
+    min-height: 1.38rem;
+    min-width: 1.38rem;
   }
 
   .masthead__tools > .theme-toggle .theme-toggle__icon svg {
-    height: 0.92rem;
-    width: 0.92rem;
+    height: 0.88rem;
+    width: 0.88rem;
   }
 
   .greedy-nav .hidden-links {
-    min-width: 10rem;
+    min-width: 10.5rem;
     right: 0;
   }
 

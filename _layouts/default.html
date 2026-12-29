@@ -33,6 +33,22 @@ layout: compress
       </footer>
     </div>
 
+    <dialog class="figure-lightbox" id="figure-lightbox" aria-label="{% if page_lang contains 'zh' %}图片预览{% else %}Figure preview{% endif %}">
+      <div class="figure-lightbox__panel">
+        <div class="figure-lightbox__head">
+          <div class="figure-lightbox__meta">
+            <span class="figure-lightbox__eyebrow">{% if page_lang contains 'zh' %}FIG. PREVIEW{% else %}FIG. PREVIEW{% endif %}</span>
+            <h3 class="figure-lightbox__title" id="figure-lightbox-title"></h3>
+          </div>
+          <button class="figure-lightbox__close" type="button" aria-label="{% if page_lang contains 'zh' %}关闭预览{% else %}Close preview{% endif %}">&times;</button>
+        </div>
+        <div class="figure-lightbox__body">
+          <img class="figure-lightbox__img" id="figure-lightbox-img" src="" alt="">
+        </div>
+        <p class="figure-lightbox__caption" id="figure-lightbox-caption"></p>
+      </div>
+    </dialog>
+
     {% include scripts.html %}
 
   </body>
