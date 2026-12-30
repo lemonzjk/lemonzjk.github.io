@@ -94,8 +94,14 @@
     var defaultText = summary.dataset.defaultLabel || 'BibTeX';
     var nextText = defaultText;
 
-    if (state === 'copied') nextText = copiedText;
-    if (state === 'failed') nextText = failedText;
+    if (state === 'copied') {
+      nextText = copiedText;
+      showCopyToast(isChinesePage() ? '已复制 BibTeX 引用' : 'Copied BibTeX citation', false);
+    }
+    if (state === 'failed') {
+      nextText = failedText;
+      showCopyToast(isChinesePage() ? '复制 BibTeX 失败' : 'Failed to copy BibTeX', true);
+    }
     if (label) label.textContent = nextText;
 
     summary.classList.toggle('is-copied', state === 'copied');

@@ -34,7 +34,7 @@ stylesheets:
             <div class="cv-field cv-field--full"><span class="cv-star">☆</span><span><span class="cv-field-label">研究方向：</span><strong>视频异常理解</strong>，<span class="cv-research-italic">语言化学习，智能体，多模态大语言模型</span></span></div>
           </div>
         </div>
-        <img class="cv-photo" src="/assets/cv-photo-v013.png" alt="郑健康">
+        <img class="cv-photo" src="/assets/cv-photo-v013.webp" alt="郑健康">
       </div>
     </header>
 
@@ -81,7 +81,7 @@ stylesheets:
     </div>
 
     <div class="cv-pub">
-      [3] Mengjingcheng Mo, <strong class="cv-self">Jiankang Zheng</strong>, Jiaxu Leng, Xinbo Gao*, “Retrieval-Guided Contextual Inference for <span class="cv-underline">Training-Free Video Anomaly Detection</span> in Low-Light Scenarios,” <em>ACM International Conference on Multimedia Retrieval</em> (ICMR), 2026. (CCF-B; <span class="cv-kw-blue">上下文学习</span>)
+      [3] Mengjingcheng Mo, <strong class="cv-self">Jiankang Zheng</strong>, Jiaxu Leng*, Xinbo Gao, “Retrieval-Guided Contextual Inference for <span class="cv-underline">Training-Free Video Anomaly Detection</span> in Low-Light Scenarios,” <em>ACM International Conference on Multimedia Retrieval</em> (ICMR), 2026. (CCF-B; <span class="cv-kw-blue">上下文学习</span>)
       <ul class="cv-arrow-list">
         <li>针对现有无训练异常检测方法依赖当前片段观测，在视觉线索不足时易产生不可靠判断的问题，提出检索增强上下文推理方法，通过融合语义上下文与参考上下文增强异常判别可靠性。</li>
       </ul>

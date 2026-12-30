@@ -1,5 +1,5 @@
 ---
-seo_title: "Jiankang Zheng 郑健康"
+seo_title: "Jiankang Zheng"
 description: "Jiankang Zheng (郑健康), M.S. student at Chongqing University of Posts and Telecommunications and 2027 Fall Ph.D. applicant, focusing on Video Anomaly Understanding and multimodal LLMs during M.S., and planning to explore 3D hyperspectral vision and hyperspectral novel view synthesis for Ph.D."
 keywords: "Jiankang Zheng, 郑健康, Video Anomaly Understanding, 视频异常理解, CQUPT, 重庆邮电大学, multimodal large models, 多模态大模型, Ph.D. applicant, 3D Hyperspectral Vision, 高光谱三维视觉, Hyperspectral Novel View Synthesis, 高光谱新视角合成"
 hide_title: true
@@ -95,7 +95,7 @@ redirect_from:
 <div class="publication-card featured" data-category="all" data-route="blue">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
-      <img class="pub-card-image" src="/assets/paper_imgs/icml26-lrpo.png" alt="LRPO overview" loading="lazy" decoding="async">
+      <img class="pub-card-image" src="/assets/paper_imgs/icml26-lrpo.webp" alt="LRPO overview" loading="lazy" decoding="async">
     </div>
     <div class="pub-card-content">
       <span class="pub-card-title">Linguistic Relative Policy Optimization for Video Anomaly Reasoning</span>
@@ -126,7 +126,7 @@ redirect_from:
 <div class="publication-card featured" data-category="all" data-route="green">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
-      <img class="pub-card-image" src="/assets/paper_imgs/tmm-ughr.png" alt="Uncertainty-guided hierarchical retrieval" loading="lazy" decoding="async">
+      <img class="pub-card-image" src="/assets/paper_imgs/tmm-ughr.webp" alt="Uncertainty-guided hierarchical retrieval" loading="lazy" decoding="async">
     </div>
     <div class="pub-card-content">
       <span class="pub-card-title">Training-Free Video Anomaly Detection via Uncertainty-Guided Hierarchical Retrieval with Vision-Language Models</span>
@@ -156,7 +156,7 @@ redirect_from:
 <div class="publication-card featured" data-category="all" data-route="purple">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
-      <img class="pub-card-image" src="/assets/paper_imgs/icmr26-reci.png" alt="Low-light contextual inference" loading="lazy" decoding="async">
+      <img class="pub-card-image" src="/assets/paper_imgs/icmr26-reci.webp" alt="Low-light contextual inference" loading="lazy" decoding="async">
     </div>
     <div class="pub-card-content">
       <span class="pub-card-title">Retrieval-Guided Contextual Inference for Training-Free Video Anomaly Detection in Low-Light Scenarios</span>
@@ -278,7 +278,7 @@ redirect_from:
           <details class="pub-cite">
             <summary class="pub-link pub-link--bib"><i class="fas fa-quote-left pub-link__icon" aria-hidden="true"></i><span>BibTeX</span></summary>
 <pre>@inproceedings{NEURIPS2025_de02de51,
-  author={Mo, Mengjingcheng and Tong, Xinyang and Tan, Mingpi and Leng, Jiaxu and Zheng, JianKang and Liu, Yiran and Chen, Haosheng and Gan, Ji and Li, Weisheng and Gao, Xinbo},
+  author={Mo, Mengjingcheng and Tong, Xinyang and Tan, Mingpi and Leng, Jiaxu and Zheng, Jiankang and Liu, Yiran and Chen, Haosheng and Gan, Ji and Li, Weisheng and Gao, Xinbo},
   booktitle={Advances in Neural Information Processing Systems},
   doi={10.52202/085713-5057},
   editor={D. Belgrave and C. Zhang and H. Lin and R. Pascanu and P. Koniusz and M. Ghassemi and N. Chen},
@@ -302,7 +302,7 @@ redirect_from:
 <div class="project-card" data-category="project">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
-      <img class="pub-card-image" src="/assets/project_imgs/garden.png" alt="GARDEN smart sanitation model overview" loading="lazy" decoding="async">
+      <img class="pub-card-image" src="/assets/project_imgs/garden.webp" alt="GARDEN smart sanitation model overview" loading="lazy" decoding="async">
     </div>
     <div class="pub-card-content">
       <strong class="project-card-title">GARDEN Smart Sanitation Foundation Model</strong>

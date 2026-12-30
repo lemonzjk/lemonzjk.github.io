@@ -11,7 +11,7 @@ stylesheets:
 
 <div class="cv-wrap">
   <div class="cv-toolbar" aria-label="CV actions">
-    <a class="cv-action" href="/files/cv-en.pdf?v=20261229" target="_blank" rel="noopener">Download English PDF</a>
+    <a class="cv-action" href="/files/cv-en.pdf?v=20261230" target="_blank" rel="noopener">Download English PDF</a>
     <a class="cv-action cv-action--ghost" href="/cv/">中文简历</a>
   </div>
 
@@ -34,7 +34,7 @@ stylesheets:
             <div class="cv-field cv-field--full"><span class="cv-star">☆</span><span><span class="cv-field-label">Research Interests:</span> <strong>Video Anomaly Understanding</strong>, <span class="cv-research-italic">Linguistic Learning, Agents, Multimodal Large Language Models</span></span></div>
           </div>
         </div>
-        <img class="cv-photo" src="/assets/cv-photo-v013.png" alt="Jiankang Zheng">
+        <img class="cv-photo" src="/assets/cv-photo-v013.webp" alt="Jiankang Zheng">
       </div>
     </header>
 
@@ -81,7 +81,7 @@ stylesheets:
     </div>
 
     <div class="cv-pub">
-      [3] Mengjingcheng Mo, <strong class="cv-self">Jiankang Zheng</strong>, Jiaxu Leng, Xinbo Gao*, “Retrieval-Guided Contextual Inference for <span class="cv-underline">Training-Free Video Anomaly Detection</span> in Low-Light Scenarios,” <em>ACM International Conference on Multimedia Retrieval</em> (ICMR), 2026. (CCF-B; <span class="cv-kw-blue">In-Context Learning</span>)
+      [3] Mengjingcheng Mo, <strong class="cv-self">Jiankang Zheng</strong>, Jiaxu Leng*, Xinbo Gao, “Retrieval-Guided Contextual Inference for <span class="cv-underline">Training-Free Video Anomaly Detection</span> in Low-Light Scenarios,” <em>ACM International Conference on Multimedia Retrieval</em> (ICMR), 2026. (CCF-B; <span class="cv-kw-blue">In-Context Learning</span>)
       <ul class="cv-arrow-list">
         <li>Addressing the limitation that existing training-free methods rely solely on current-clip observations under low-light conditions, we propose a retrieval-guided contextual inference approach fusing semantic and reference contexts to strengthen anomaly discrimination reliability.</li>
       </ul>

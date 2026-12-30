@@ -91,7 +91,7 @@ stylesheets:
 <div class="publication-card featured" data-category="all" data-route="blue">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
-      <img class="pub-card-image" src="/assets/paper_imgs/icml26-lrpo.png" alt="LRPO overview" loading="lazy" decoding="async">
+      <img class="pub-card-image" src="/assets/paper_imgs/icml26-lrpo.webp" alt="LRPO overview" loading="lazy" decoding="async">
     </div>
     <div class="pub-card-content">
       <span class="pub-card-title">Linguistic Relative Policy Optimization for Video Anomaly Reasoning</span>
@@ -122,7 +122,7 @@ stylesheets:
 <div class="publication-card featured" data-category="all" data-route="green">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
-      <img class="pub-card-image" src="/assets/paper_imgs/tmm-ughr.png" alt="Uncertainty-guided hierarchical retrieval" loading="lazy" decoding="async">
+      <img class="pub-card-image" src="/assets/paper_imgs/tmm-ughr.webp" alt="Uncertainty-guided hierarchical retrieval" loading="lazy" decoding="async">
     </div>
     <div class="pub-card-content">
       <span class="pub-card-title">Training-Free Video Anomaly Detection via Uncertainty-Guided Hierarchical Retrieval with Vision-Language Models</span>
@@ -152,7 +152,7 @@ stylesheets:
 <div class="publication-card featured" data-category="all" data-route="purple">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
-      <img class="pub-card-image" src="/assets/paper_imgs/icmr26-reci.png" alt="Low-light contextual inference" loading="lazy" decoding="async">
+      <img class="pub-card-image" src="/assets/paper_imgs/icmr26-reci.webp" alt="Low-light contextual inference" loading="lazy" decoding="async">
     </div>
     <div class="pub-card-content">
       <span class="pub-card-title">Retrieval-Guided Contextual Inference for Training-Free Video Anomaly Detection in Low-Light Scenarios</span>
@@ -274,7 +274,7 @@ stylesheets:
           <details class="pub-cite">
             <summary class="pub-link pub-link--bib"><i class="fas fa-quote-left pub-link__icon" aria-hidden="true"></i><span>BibTeX</span></summary>
 <pre>@inproceedings{NEURIPS2025_de02de51,
-  author={Mo, Mengjingcheng and Tong, Xinyang and Tan, Mingpi and Leng, Jiaxu and Zheng, JianKang and Liu, Yiran and Chen, Haosheng and Gan, Ji and Li, Weisheng and Gao, Xinbo},
+  author={Mo, Mengjingcheng and Tong, Xinyang and Tan, Mingpi and Leng, Jiaxu and Zheng, Jiankang and Liu, Yiran and Chen, Haosheng and Gan, Ji and Li, Weisheng and Gao, Xinbo},
   booktitle={Advances in Neural Information Processing Systems},
   doi={10.52202/085713-5057},
   editor={D. Belgrave and C. Zhang and H. Lin and R. Pascanu and P. Koniusz and M. Ghassemi and N. Chen},
@@ -298,7 +298,7 @@ stylesheets:
 <div class="project-card" data-category="project">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
-      <img class="pub-card-image" src="/assets/project_imgs/garden.png" alt="GARDEN 智慧环卫大模型项目图" loading="lazy" decoding="async">
+      <img class="pub-card-image" src="/assets/project_imgs/garden.webp" alt="GARDEN 智慧环卫大模型项目图" loading="lazy" decoding="async">
     </div>
     <div class="pub-card-content">
       <strong class="project-card-title">GARDEN 智慧环卫大模型</strong>

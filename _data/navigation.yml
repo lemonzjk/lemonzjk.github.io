@@ -7,10 +7,10 @@ main:
   - title: "Experience"
     url: "/#experience"
 
-  - title: "Pub"
+  - title: "Publications"
     url: "/#publications"
 
-  - title: "Project"
+  - title: "Projects"
     url: "/#projects"
 
   - title: "Awards"

@@ -6,10 +6,10 @@ description              : &description "Academic homepage of Jiankang Zheng (�
 url                      : "https://lemonzjk.github.io"
 baseurl                  : ""
 repository               : "lemonzjk/lemonzjk.github.io"
-asset_version            : "20261230-cv-mobile-v4"
+asset_version            : "20261230-polish-v1"
 
 author:
-  avatar           : "/assets/avatar-ai-selected.png"
+  avatar           : "/assets/avatar-ai-selected.webp"
   name             : "Jiankang Zheng"
   name_zh          : "郑健康"
   pronouns         : "M.S. Student"
@@ -79,7 +79,7 @@ facebook:
 og_image                 :
 social:
   type                   : "Person"
-  name                   : "Jiankang Zheng 郑健康"
+  name                   : "Jiankang Zheng"
   links:
     - "https://scholar.google.com/citations?user=ntH6xVMAAAAJ"
     - "https://github.com/lemonzjk"

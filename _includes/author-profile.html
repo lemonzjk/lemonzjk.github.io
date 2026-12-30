@@ -100,13 +100,13 @@
         <li><a href="{{ author.researchgate }}"><i class="fab fa-fw fa-researchgate icon-pad-right" aria-hidden="true"></i>ResearchGate</a></li>
       {% endif %}
       {% if author.cv %}
-        <li><a href="{{ cv_url | prepend: site.baseurl }}" target="_blank" rel="noopener">{% include sidebar-icon.html icon="cv" class="author__icon--cv" %}{{ cv_label }}</a></li>
+        <li><a href="{{ cv_url | prepend: site.baseurl }}">{% include sidebar-icon.html icon="cv" class="author__icon--cv" %}{{ cv_label }}</a></li>
       {% endif %}
       {% if author.uri %}
         <li><a href="{{ author.uri }}" target="_blank" rel="noopener">{% include sidebar-icon.html icon="blog" class="author__icon--blog" %}{{ blog_label }}</a></li>
       {% endif %}
       {% if author.googlescholar %}
-        <li class="author__scholar"><a href="{{ author.googlescholar }}">{% include sidebar-icon.html icon="scholar" class="author__icon--scholar" %}{{ scholar_label }}</a></li>
+        <li class="author__scholar"><a href="{{ author.googlescholar }}" target="_blank" rel="noopener">{% include sidebar-icon.html icon="scholar" class="author__icon--scholar" %}{{ scholar_label }}</a></li>
       {% endif %}
       {% if author.bitbucket %}
         <li><a href="https://bitbucket.org/{{ author.bitbucket }}"><i class="fab fa-fw fa-bitbucket icon-pad-right" aria-hidden="true"></i>Bitbucket</a></li>
@@ -118,7 +118,7 @@
         <li><a href="https://dribbble.com/{{ author.dribbble }}"><i class="fab fa-fw fa-dribbble icon-pad-right" aria-hidden="true"></i>Dribbble</a></li>
       {% endif %}      
       {% if author.github %}
-        <li><a href="https://github.com/{{ author.github }}">{% include sidebar-icon.html icon="github" %}Github</a></li>
+        <li><a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener">{% include sidebar-icon.html icon="github" %}Github</a></li>
       {% endif %}
       {% if author.kaggle %}
         <li><a href="https://kaggle.com/{{ author.kaggle }}"><i class="fab fa-fw fa-kaggle icon-pad-right" aria-hidden="true"></i>Kaggle</a></li>
