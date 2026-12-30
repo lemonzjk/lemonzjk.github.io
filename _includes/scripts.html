@@ -9,8 +9,12 @@
     if (persist) {
       localStorage.setItem('site-theme-v2', theme);
     }
+    var isDark = theme === 'dark';
+    var metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      metaTheme.setAttribute('content', isDark ? '#070b14' : '#e8f0fc');
+    }
     document.querySelectorAll('.theme-toggle').forEach(function(button) {
-      var isDark = theme === 'dark';
       button.setAttribute('aria-pressed', isDark ? 'true' : 'false');
       button.classList.toggle('is-dark', isDark);
     });
@@ -186,6 +190,34 @@
         }).catch(function() {
           setSidebarCopyState(trigger, 'failed', value);
         });
+      });
+    });
+  }
+
+  function initLanguageSwitch() {
+    document.querySelectorAll('.language-switch').forEach(function(link) {
+      link.addEventListener('click', function(event) {
+        var href = link.getAttribute('href');
+        if (!href) return;
+
+        var targetUrl = new URL(href, window.location.href);
+        var targetPath = normalizedPath(targetUrl.pathname);
+        if (targetPath !== '/' && targetPath !== '/zh') return;
+
+        var activeHash = window.location.hash || '';
+        if (!activeHash && window.pageYOffset >= 160) {
+          var currentNav = document.querySelector('.greedy-nav .visible-links a.is-current[href*="#"]');
+          if (currentNav) {
+            var currentUrl = samePageHashUrl(currentNav);
+            if (currentUrl && currentUrl.hash) {
+              activeHash = currentUrl.hash;
+            }
+          }
+        }
+
+        if (!activeHash) return;
+        event.preventDefault();
+        window.location.href = targetUrl.pathname + targetUrl.search + activeHash;
       });
     });
   }
@@ -425,7 +457,7 @@
     var titleEl = document.getElementById('figure-lightbox-title');
     var captionEl = document.getElementById('figure-lightbox-caption');
     var closeBtn = dialog.querySelector('.figure-lightbox__close');
-    var zoomLabel = isChinesePage() ? '点击放大' : 'Expand';
+    var zoomLabel = isChinesePage() ? '⤢ 点击放大' : '⤢ Expand';
 
     function closeLightbox() {
       if (typeof dialog.close === 'function' && dialog.open) {
@@ -500,6 +532,7 @@
     initBibCopy();
     initNewsToggle();
     initScrollSpy();
+    initLanguageSwitch();
     initSidebarCopy();
     initMastheadFit();
     initFigureLightbox();

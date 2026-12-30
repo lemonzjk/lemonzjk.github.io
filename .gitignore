@@ -18,6 +18,7 @@ pnpm-lock.yaml
 # Local-only files
 local/
 legacy-homepage/
+SESSION_HANDOFF.md
 .agents/
 .codex/
 assets/cv-zh.pdf

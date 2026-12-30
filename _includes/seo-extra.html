@@ -18,7 +18,7 @@
   {% endif %}
   <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
 {% endif %}
-{% if page.permalink == '/' or page.permalink == '/zh/' %}
+{% if page.permalink == '/' or page.permalink == '/zh/' or page.permalink == '/cv/' or page.permalink == '/cv-en/' %}
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -27,7 +27,7 @@
       "name": "Jiankang Zheng",
       "alternateName": {{ page.aliases | default: "郑健康, Jiankang Zheng, Zheng Jiankang" | jsonify }},
       "url": {{ site.url | jsonify }},
-      "image": {{ site.author.avatar | absolute_url | jsonify }},
+      "image": {{ site.og_image | default: site.author.avatar | absolute_url | jsonify }},
       "jobTitle": "{% if page_lang contains 'zh' %}硕士研究生；2027 Fall 博士申请者{% else %}M.S. Student; 2027 Fall Ph.D. Applicant{% endif %}",
       "affiliation": {
         "@type": "CollegeOrUniversity",

@@ -6,7 +6,7 @@ description              : &description "Academic homepage of Jiankang Zheng (éƒ
 url                      : "https://lemonzjk.github.io"
 baseurl                  : ""
 repository               : "lemonzjk/lemonzjk.github.io"
-asset_version            : "20261230-polish-v1"
+asset_version            : "20261230-visual-v6"
 
 author:
   avatar           : "/assets/avatar-ai-selected.webp"
@@ -62,7 +62,7 @@ comments:
   provider               :
 
 atom_feed:
-  hide                   : false
+  hide                   : true
   path                   :
 
 google_site_verification :
@@ -76,7 +76,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :
+og_image                 : "/assets/avatar-og.jpg"
 social:
   type                   : "Person"
   name                   : "Jiankang Zheng"
@@ -97,6 +97,7 @@ include:
 exclude:
   - DEPLOY.md
   - README.md
+  - SESSION_HANDOFF.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

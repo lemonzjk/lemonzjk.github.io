@@ -5,19 +5,26 @@
 {% include seo.html %}
 {% include seo-extra.html %}
 
+{% unless site.atom_feed.hide %}
 <link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ site.baseurl }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
+{% endunless %}
 
 <!-- http://t.co/dKP3o1e -->
 <meta name="HandheldFriendly" content="True">
 <meta name="MobileOptimized" content="320">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<meta name="theme-color" content="#e8f0fc" id="site-theme-color">
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
   (function() {
     var storedTheme = localStorage.getItem('site-theme-v2');
     var theme = storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : 'light';
     document.documentElement.setAttribute('data-theme', theme);
+    var metaTheme = document.getElementById('site-theme-color');
+    if (metaTheme) {
+      metaTheme.setAttribute('content', theme === 'dark' ? '#070b14' : '#e8f0fc');
+    }
   })();
 </script>
 

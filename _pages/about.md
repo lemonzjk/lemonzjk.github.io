@@ -23,7 +23,7 @@ redirect_from:
   <h1 class="hero-card__title">M.S. Student in Computer Science at CQUPT</h1>
   <p class="hero-card__affiliation">Advised by <strong><a class="profile-person-link" href="https://faculty.cqupt.edu.cn/lengjiaxu/en/index.htm">Assoc. Prof. Jiaxu Leng</a></strong> in <strong><a class="profile-person-link" href="https://faculty.xidian.edu.cn/GXB/en/index.htm">Prof. Xinbo Gao</a></strong>'s team; Research Assistant at Chongqing Institute of Brain and Intelligence (CIBI).</p>
   <div class="hero-card__divider" aria-hidden="true"></div>
-  <p class="hero-card__bio">My M.S. research aims to advance video anomaly analysis from conventional detection toward reasoning-driven anomaly understanding with multimodal large language models, while for my Ph.D. I plan to explore <strong>3D hyperspectral vision</strong>, particularly <strong>hyperspectral novel view synthesis</strong> (survey: <a href="https://lemonzjk.github.io/3D-HSI-Timeline/" target="_blank" rel="noopener">3D-HSI-Timeline</a>, continuously updated). I am applying for <strong>2027 Fall Ph.D. programs</strong> and welcome research discussions or collaborations.</p>
+  <p class="hero-card__bio">My M.S. research aims to advance video anomaly analysis from conventional detection toward reasoning-driven anomaly understanding with multimodal large language models, while for my Ph.D. I plan to explore <strong>3D hyperspectral vision</strong>, particularly <strong>hyperspectral novel view synthesis</strong> (survey: <a class="hero-inline-pill" href="https://lemonzjk.github.io/3D-HSI-Timeline/" target="_blank" rel="noopener">3D-HSI-Timeline<span class="hero-inline-pill__arrow" aria-hidden="true">↗</span></a>, continuously updated). I am applying for <strong>2027 Fall Ph.D. programs</strong> and welcome research discussions or collaborations.</p>
   <div class="research-tags" aria-label="Research interests">
     <span class="research-tag research-tag--blue">Video Anomaly Understanding</span>
     <span class="research-tag research-tag--green">Multimodal LLMs</span>
@@ -32,7 +32,7 @@ redirect_from:
   </div>
 </section>
 
-<h2 id="news" data-en="01">News</h2>
+<h2 id="news" data-en="01 · UPDATES">News</h2>
 <div class="news-box">
   <ul class="news-list">
     <li><span class="news-date">2026.10</span><span class="news-icon" aria-hidden="true">🏆</span><span class="news-text">Awarded the National Scholarship for Graduate Students.</span></li>
@@ -53,7 +53,7 @@ redirect_from:
   </div>
 </div>
 
-<h2 id="experience" data-en="02">Experience</h2>
+<h2 id="experience" data-en="02 · EDUCATION">Experience</h2>
 
 <div class="experience-container">
   <div class="experience-card">
@@ -81,7 +81,7 @@ redirect_from:
   </div>
 </div>
 
-<h2 id="publications" data-en="03">Publications</h2>
+<h2 id="publications" data-en="03 · RESEARCH">Publications</h2>
 
 <div class="pub-toolbar">
   <div class="pub-view-switch" role="tablist" aria-label="Publication view">
@@ -298,7 +298,7 @@ redirect_from:
 <script src="/assets/js/show_publications.js"></script>
 <script src="/assets/js/pub_media_rotator.js"></script>
 
-<h2 id="projects" data-en="04">Projects</h2>
+<h2 id="projects" data-en="04 · SYSTEMS">Projects</h2>
 <div class="project-card" data-category="project">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
@@ -326,19 +326,43 @@ redirect_from:
   </div>
 </div>
 
-<h2 id="patents" data-en="05">Patents</h2>
+<h2 id="patents" data-en="05 · IP">Patents</h2>
+<div class="patent-box">
+  <ul class="patent-list">
+    <li>
+      <span class="news-date">2025.12.04</span>
+      <div class="patent-body">
+        <div class="patent-head">
+          <span class="patent-title">Uncertainty-Guided Hierarchical Retrieval for Sanitation Video Garbage Detection</span>
+          <span class="patent-status">Accepted</span>
+        </div>
+        <div class="patent-authors">Jiaxu Leng, <strong>Jiankang Zheng</strong>, Mengjingcheng Mo, Shuang Li, and Xinbo Gao</div>
+      </div>
+    </li>
+    <li>
+      <span class="news-date">2025.11.03</span>
+      <div class="patent-body">
+        <div class="patent-head">
+          <span class="patent-title">Multimodal UAV Video Anomaly Detection and Decision Method for Sanitation Tasks</span>
+          <span class="patent-status">Accepted</span>
+        </div>
+        <div class="patent-authors">Jiaxu Leng, Xinyang Tong, Mengjingcheng Mo, <strong>Jiankang Zheng</strong>, and Xinbo Gao</div>
+      </div>
+    </li>
+  </ul>
+</div>
 
-- *2025.12.04* Uncertainty-Guided Hierarchical Retrieval for Sanitation Video Garbage Detection, accepted. Jiaxu Leng, **Jiankang Zheng**, Mengjingcheng Mo, Shuang Li, and Xinbo Gao.
-- *2025.11.03* Multimodal UAV Video Anomaly Detection and Decision Method for Sanitation Tasks, accepted. Jiaxu Leng, Xinyang Tong, Mengjingcheng Mo, **Jiankang Zheng**, and Xinbo Gao.
+<h2 id="awards" data-en="06 · RECOGNITION">Honors &amp; Awards</h2>
+<div class="awards-box">
+  <ul class="awards-list">
+    <li class="award-item--top"><span class="news-date">2026</span><span class="award-icon" aria-hidden="true">🏆</span><span class="award-text"><strong>National Scholarship</strong>, Ministry of Education of China.<span class="award-badge">National</span></span></li>
+    <li><span class="news-date">2025</span><span class="award-icon" aria-hidden="true">🥇</span><span class="award-text">First-Class Graduate Academic Scholarship, Chongqing University of Posts and Telecommunications.</span></li>
+    <li><span class="news-date">2025</span><span class="award-icon" aria-hidden="true">🏅</span><span class="award-text">Third Prize, 22nd Huawei Cup China Post-Graduate Mathematical Contest in Modeling.</span></li>
+    <li><span class="news-date">2024</span><span class="award-icon" aria-hidden="true">🥈</span><span class="award-text">Second-Class Graduate Academic Scholarship, Chongqing University of Posts and Telecommunications.</span></li>
+  </ul>
+</div>
 
-<h2 id="awards" data-en="06">Honors &amp; Awards</h2>
-
-- *2026* National Scholarship, Ministry of Education of China.
-- *2025* First-Class Graduate Academic Scholarship, Chongqing University of Posts and Telecommunications.
-- *2025* Third Prize, 22nd Huawei Cup China Post-Graduate Mathematical Contest in Modeling.
-- *2024* Second-Class Graduate Academic Scholarship, Chongqing University of Posts and Telecommunications.
-
-<h2 id="services" data-en="07">Services &amp; Exchanges</h2>
+<h2 id="services" data-en="07 · COMMUNITY">Services &amp; Exchanges</h2>
 <div class="service-exchange-grid">
   <div class="info-glass-card">
     <div class="info-glass-card__head">
@@ -362,7 +386,7 @@ redirect_from:
   </div>
 </div>
 
-<h2 id="skills" data-en="08">Skills</h2>
+<h2 id="skills" data-en="08 · TOOLKIT">Skills</h2>
 <div class="skills-grid">
   <div class="skill-card">
     <div class="skill-card__head"><h3 class="skill-card__title">Research</h3></div>

@@ -183,6 +183,8 @@ body::before {
 .project-card::before,
 .info-glass-card::before,
 .skill-card::before,
+.patent-box::before,
+.awards-box::before,
 #full-publications::before,
 .page__content > ul::before,
 #main .sidebar > div[itemscope]::before,
@@ -1058,7 +1060,7 @@ a:hover {
           backdrop-filter: blur(14px) saturate(180%);
   border: 1px solid rgba(255, 255, 255, 0.9);
   border-radius: 999px;
-  bottom: 12px;
+  bottom: 10px;
   box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14), 0 0 0 1px rgba(15, 23, 42, 0.06);
   color: #161815;
   content: attr(data-zoom-label);
@@ -1066,13 +1068,13 @@ a:hover {
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.04em;
-  opacity: 0;
-  padding: 4px 10px;
+  opacity: 0.76;
+  padding: 3px 9px;
   pointer-events: none;
   position: absolute;
-  right: 12px;
-  transform: translateY(3px);
-  transition: opacity 0.16s ease, transform 0.16s var(--ease-out);
+  right: 10px;
+  transform: translateY(0);
+  transition: opacity 0.16s ease, transform 0.16s var(--ease-out), background 0.16s ease, color 0.16s ease;
 }
 
 .pub-card-media.is-zoomable:hover,
@@ -1085,8 +1087,10 @@ a:hover {
 
 .pub-card-media.is-zoomable:hover::after,
 .pub-card-media.is-zoomable:focus-visible::after {
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--link);
   opacity: 1;
-  transform: translateY(0);
+  transform: translateY(-1px);
 }
 
 .pub-card-image,
@@ -1979,6 +1983,8 @@ a:hover {
   .head-mark,
   .status-banner,
   .news-box,
+  .patent-box,
+  .awards-box,
   .experience-card,
   .publication-card,
   .project-card,
@@ -2568,5 +2574,315 @@ a:hover {
     display: block;
     font-size: 0.85rem;
     margin: 2px 0 0;
+  }
+}
+
+/* ==========================================================================
+   VISUAL V6: HERO INLINE PILL, SIDEBAR AFFORDANCES, PATENTS & AWARDS CARDS
+   ========================================================================== */
+.hero-inline-pill {
+  align-items: center;
+  background: linear-gradient(180deg, rgba(235, 234, 255, 0.9), rgba(224, 236, 255, 0.74));
+  border: 1px solid rgba(108, 102, 204, 0.28);
+  border-radius: 999px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 2px 8px -3px rgba(84, 72, 168, 0.24);
+  color: #3c3a8a !important;
+  display: inline-flex;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  gap: 3px;
+  line-height: 1.35;
+  padding: 1.5px 9px;
+  text-decoration: none !important;
+  transition: transform 0.15s var(--ease-out), box-shadow 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+  vertical-align: 0.5px;
+}
+
+.hero-inline-pill__arrow {
+  display: inline-block;
+  font-size: 10.5px;
+  opacity: 0.78;
+  transition: transform 0.15s var(--ease-out), opacity 0.15s ease;
+}
+
+.hero-inline-pill:hover {
+  background: linear-gradient(180deg, rgba(242, 241, 255, 0.98), rgba(226, 238, 255, 0.92));
+  border-color: rgba(108, 102, 204, 0.44);
+  box-shadow: inset 0 1px 0 #ffffff, 0 5px 12px -4px rgba(84, 72, 168, 0.32);
+  color: #2c2a70 !important;
+  text-decoration: none !important;
+  transform: translateY(-1px);
+}
+
+.hero-inline-pill:hover .hero-inline-pill__arrow {
+  opacity: 1;
+  transform: translate(1px, -1px);
+}
+
+@media (min-width: 1024px) {
+  .author__urls--academic > li > a {
+    padding-right: 36px;
+    position: relative;
+  }
+
+  .author__urls--academic > li > a[target="_blank"]::after {
+    color: var(--muted);
+    content: "↗";
+    font-size: 11px;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    right: 9px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: opacity 0.14s ease, transform 0.14s ease, color 0.14s ease;
+  }
+
+  .author__urls--academic > li > a[target="_blank"]:hover::after {
+    color: var(--link);
+    opacity: 0.9;
+    transform: translate(1px, calc(-50% - 1px));
+  }
+
+  .author__urls--academic > li > a.author-copy-trigger::after {
+    color: var(--muted);
+    content: attr(data-copy-hint);
+    font-size: 10px;
+    font-weight: 500;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: opacity 0.14s ease, color 0.14s ease;
+  }
+
+  .author__urls--academic > li > a.author-copy-trigger:hover::after {
+    color: var(--link);
+    opacity: 0.85;
+  }
+
+  .author__urls--academic > li > a.author-copy-trigger.is-copied::after,
+  .author__urls--academic > li > a.author-copy-trigger.is-copy-failed::after {
+    opacity: 0 !important;
+  }
+}
+
+/* Structured Patents & Honors Glass Cards */
+.patent-box,
+.awards-box {
+  background: var(--glass-surface);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+          backdrop-filter: blur(22px) saturate(185%);
+  border: 1px solid var(--glass-border);
+  border-radius: 22px;
+  box-shadow: var(--glass-shadow);
+  margin-bottom: 1.4rem;
+  overflow: visible;
+  padding: 6px 18px;
+  position: relative;
+}
+
+.patent-list,
+.awards-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.patent-list li {
+  align-items: baseline;
+  border-bottom: 1px solid var(--line-soft);
+  border-radius: 10px;
+  column-gap: 12px;
+  display: grid;
+  grid-template-columns: 86px minmax(0, 1fr);
+  margin: 0;
+  padding: 12px 6px;
+  transition: background 0.14s ease;
+}
+
+.patent-list li:last-child,
+.awards-list li:last-child {
+  border-bottom: none;
+}
+
+.patent-list li:hover,
+.awards-list li:hover {
+  background: rgba(255, 255, 255, 0.52);
+}
+
+.patent-body {
+  min-width: 0;
+}
+
+.patent-head {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin-bottom: 3px;
+}
+
+.patent-title {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.patent-status {
+  background: rgba(226, 246, 238, 0.9);
+  border: 1px solid rgba(46, 152, 114, 0.28);
+  border-radius: 999px;
+  color: #1b6b4f;
+  display: inline-flex;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+
+.patent-authors {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.patent-authors strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.awards-list li {
+  align-items: baseline;
+  border-bottom: 1px solid var(--line-soft);
+  border-radius: 10px;
+  column-gap: 10px;
+  display: grid;
+  grid-template-columns: 58px 20px minmax(0, 1fr);
+  line-height: 1.58;
+  margin: 0;
+  padding: 10px 6px;
+  transition: background 0.14s ease;
+}
+
+.award-icon {
+  align-items: center;
+  display: inline-flex;
+  font-size: 13.5px;
+  justify-content: center;
+  line-height: 1;
+  user-select: none;
+}
+
+.award-text {
+  color: var(--ink-secondary);
+  font-size: 14px;
+  min-width: 0;
+}
+
+.award-text strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.award-item--top {
+  background: linear-gradient(90deg, rgba(253, 242, 210, 0.42), rgba(255, 255, 255, 0.15));
+}
+
+.award-badge {
+  background: rgba(253, 242, 210, 0.92);
+  border: 1px solid rgba(238, 178, 17, 0.34);
+  border-radius: 999px;
+  color: var(--route-gold-ink);
+  display: inline-flex;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-left: 7px;
+  padding: 1.5px 8px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+
+@media (max-width: 720px) {
+  .patent-box,
+  .awards-box {
+    padding: 4px 12px;
+  }
+
+  .patent-list li {
+    grid-template-columns: 1fr;
+    padding: 11px 4px;
+    row-gap: 5px;
+  }
+
+  .patent-list .news-date {
+    justify-self: start;
+  }
+
+  .awards-list li {
+    column-gap: 8px;
+    grid-template-columns: 54px 18px minmax(0, 1fr);
+    padding: 9px 2px;
+  }
+
+  .collaborators-card {
+    border-radius: 20px;
+    margin-top: 10px;
+    padding: 11px 10px 10px;
+  }
+
+  .collaborators-card__title {
+    margin: 0 2px 8px;
+  }
+
+  .collab-list {
+    display: grid;
+    gap: 6px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .collab-item {
+    align-items: center;
+    background: rgba(255, 255, 255, 0.46);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 8px 4px 7px;
+    text-align: center;
+  }
+
+  .collab-avatar {
+    flex: 0 0 36px;
+    height: 36px !important;
+    max-width: 36px !important;
+    width: 36px !important;
+  }
+
+  .collab-info {
+    align-items: center;
+    width: 100%;
+  }
+
+  .collab-name {
+    font-size: 12.5px;
+    max-width: 100%;
+  }
+
+  .collab-role {
+    font-size: 10px;
+    max-width: 100%;
+  }
+
+  .collab-arrow {
+    display: none;
   }
 }

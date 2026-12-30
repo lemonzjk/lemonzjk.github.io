@@ -20,7 +20,7 @@ stylesheets:
   <h1 class="hero-card__title">重庆邮电大学 · 计算机科学与技术学术型硕士</h1>
   <p class="hero-card__affiliation">导师为<strong><a class="profile-person-link" href="https://faculty.cqupt.edu.cn/lengjiaxu/zh_CN/index.htm">冷佳旭副教授</a></strong>，隶属于<strong><a class="profile-person-link" href="https://faculty.xidian.edu.cn/GXB/zh_CN/index.htm">高新波教授</a></strong>团队，并在重庆脑与智能科学中心担任科研助理。</p>
   <div class="hero-card__divider" aria-hidden="true"></div>
-  <p class="hero-card__bio">我的硕士阶段研究致力于推动视频异常分析从传统检测走向推理驱动的异常理解，并探索多模态大语言模型在视频理解中的应用；博士阶段计划聚焦于<strong>高光谱三维视觉</strong>，特别是<strong>高光谱新视角合成</strong>方向（文献整理：<a href="https://lemonzjk.github.io/3D-HSI-Timeline/" target="_blank" rel="noopener">3D-HSI-Timeline</a>，持续更新中）。目前正在申请 <strong>2027 Fall 博士研究生项目</strong>，欢迎交流科研问题或探讨合作机会。</p>
+  <p class="hero-card__bio">我的硕士阶段研究致力于推动视频异常分析从传统检测走向推理驱动的异常理解，并探索多模态大语言模型在视频理解中的应用；博士阶段计划聚焦于<strong>高光谱三维视觉</strong>，特别是<strong>高光谱新视角合成</strong>方向（文献整理：<a class="hero-inline-pill" href="https://lemonzjk.github.io/3D-HSI-Timeline/" target="_blank" rel="noopener">3D-HSI-Timeline<span class="hero-inline-pill__arrow" aria-hidden="true">↗</span></a>，持续更新中）。目前正在申请 <strong>2027 Fall 博士研究生项目</strong>，欢迎交流科研问题或探讨合作机会。</p>
   <div class="research-tags" aria-label="研究兴趣">
     <span class="research-tag research-tag--blue">视频异常理解</span>
     <span class="research-tag research-tag--green">多模态大模型</span>
@@ -29,7 +29,7 @@ stylesheets:
   </div>
 </section>
 
-<h2 id="news" data-en="NEWS">动态</h2>
+<h2 id="news" data-en="01 · NEWS">动态</h2>
 <div class="news-box">
   <ul class="news-list">
     <li><span class="news-date">2026.10</span><span class="news-icon" aria-hidden="true">🏆</span><span class="news-text">获硕士研究生国家奖学金。</span></li>
@@ -50,7 +50,7 @@ stylesheets:
   </div>
 </div>
 
-<h2 id="experience" data-en="EXPERIENCE">经历</h2>
+<h2 id="experience" data-en="02 · EXPERIENCE">经历</h2>
 <div class="experience-container">
   <div class="experience-card">
     <img src="/images/cqupt-mark.png" alt="重庆邮电大学校徽" class="experience-logo">
@@ -77,7 +77,7 @@ stylesheets:
   </div>
 </div>
 
-<h2 id="publications" data-en="PUBLICATIONS">论文</h2>
+<h2 id="publications" data-en="03 · PUBLICATIONS">论文</h2>
 
 <div class="pub-toolbar">
   <div class="pub-view-switch" role="tablist" aria-label="论文视图切换">
@@ -294,7 +294,7 @@ stylesheets:
 <script src="/assets/js/show_publications.js"></script>
 <script src="/assets/js/pub_media_rotator.js"></script>
 
-<h2 id="projects" data-en="PROJECTS">项目</h2>
+<h2 id="projects" data-en="04 · PROJECTS">项目</h2>
 <div class="project-card" data-category="project">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
@@ -322,19 +322,43 @@ stylesheets:
   </div>
 </div>
 
-<h2 id="patents" data-en="PATENTS">专利</h2>
+<h2 id="patents" data-en="05 · PATENTS">专利</h2>
+<div class="patent-box">
+  <ul class="patent-list">
+    <li>
+      <span class="news-date">2025.12.04</span>
+      <div class="patent-body">
+        <div class="patent-head">
+          <span class="patent-title">一种基于不确定性引导层级检索的环卫视频垃圾检测方法</span>
+          <span class="patent-status">已受理</span>
+        </div>
+        <div class="patent-authors">冷佳旭，<strong>郑健康</strong>，莫梦竟成，李爽，高新波</div>
+      </div>
+    </li>
+    <li>
+      <span class="news-date">2025.11.03</span>
+      <div class="patent-body">
+        <div class="patent-head">
+          <span class="patent-title">面向环卫任务的多模态无人机视频异常检测与决策方法</span>
+          <span class="patent-status">已受理</span>
+        </div>
+        <div class="patent-authors">冷佳旭，童新阳，莫梦竟成，<strong>郑健康</strong>，高新波</div>
+      </div>
+    </li>
+  </ul>
+</div>
 
-- *2025.12.04* 一种基于不确定性引导层级检索的环卫视频垃圾检测方法，已受理。冷佳旭，**郑健康**，莫梦竟成，李爽，高新波。
-- *2025.11.03* 面向环卫任务的多模态无人机视频异常检测与决策方法，已受理。冷佳旭，童新阳，莫梦竟成，**郑健康**，高新波。
+<h2 id="awards" data-en="06 · HONORS &amp; AWARDS">奖项荣誉</h2>
+<div class="awards-box">
+  <ul class="awards-list">
+    <li class="award-item--top"><span class="news-date">2026</span><span class="award-icon" aria-hidden="true">🏆</span><span class="award-text"><strong>国家奖学金</strong>。<span class="award-badge">国家级</span></span></li>
+    <li><span class="news-date">2025</span><span class="award-icon" aria-hidden="true">🥇</span><span class="award-text">重庆邮电大学研究生一等学业奖学金。</span></li>
+    <li><span class="news-date">2025</span><span class="award-icon" aria-hidden="true">🏅</span><span class="award-text">第二十二届“华为杯”中国研究生数学建模竞赛三等奖。</span></li>
+    <li><span class="news-date">2024</span><span class="award-icon" aria-hidden="true">🥈</span><span class="award-text">重庆邮电大学研究生二等学业奖学金。</span></li>
+  </ul>
+</div>
 
-<h2 id="awards" data-en="HONORS &amp; AWARDS">奖项荣誉</h2>
-
-- *2026* 国家奖学金。
-- *2025* 重庆邮电大学研究生一等学业奖学金。
-- *2025* 第二十二届“华为杯”中国研究生数学建模竞赛三等奖。
-- *2024* 重庆邮电大学研究生二等学业奖学金。
-
-<h2 id="services" data-en="SERVICES">学术服务与交流</h2>
+<h2 id="services" data-en="07 · SERVICES">学术服务与交流</h2>
 <div class="service-exchange-grid">
   <div class="info-glass-card">
     <div class="info-glass-card__head">
@@ -358,7 +382,7 @@ stylesheets:
   </div>
 </div>
 
-<h2 id="skills" data-en="SKILLS">技能</h2>
+<h2 id="skills" data-en="08 · SKILLS">技能</h2>
 <div class="skills-grid">
   <div class="skill-card">
     <div class="skill-card__head"><h3 class="skill-card__title">科研能力</h3></div>

@@ -73,10 +73,10 @@
         </li>
       {% endif %}
       {% if author.email %}
-        <li><a href="mailto:{{ author.email }}" class="author-copy-trigger" data-copy-value="{{ author.email }}" data-copy-kind="email" title="{{ author.email }}">{% include sidebar-icon.html icon="email" %}<span class="author-copy-label">{{ email_label }}</span></a></li>
+        <li><a href="mailto:{{ author.email }}" class="author-copy-trigger" data-copy-value="{{ author.email }}" data-copy-kind="email" data-copy-hint="{% if is_zh %}复制{% else %}Copy{% endif %}" title="{{ author.email }}">{% include sidebar-icon.html icon="email" %}<span class="author-copy-label">{{ email_label }}</span></a></li>
       {% endif %}
       {% if author.wechat %}
-        <li class="author__wechat"><a href="tel:{{ author.wechat }}" class="author-copy-trigger" data-copy-value="{{ author.wechat }}" data-copy-kind="wechat" title="{{ author.wechat }}">{% include sidebar-icon.html icon="wechat" class="author__icon--wechat" %}<span class="author-copy-label">{{ phone_label }}</span></a></li>
+        <li class="author__wechat"><a href="tel:{{ author.wechat }}" class="author-copy-trigger" data-copy-value="{{ author.wechat }}" data-copy-kind="wechat" data-copy-hint="{% if is_zh %}复制{% else %}Copy{% endif %}" title="{{ author.wechat }}">{% include sidebar-icon.html icon="wechat" class="author__icon--wechat" %}<span class="author-copy-label">{{ phone_label }}</span></a></li>
       {% endif %}
       {% if author.WeChat %}
         <li class="author__wechat"><a href="{{ author.WeChat }}"><i class="fab fa-fw fa-weixin icon-pad-right" aria-hidden="true"></i>WeChat</a></li>
