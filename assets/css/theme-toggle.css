@@ -734,6 +734,7 @@ html[data-theme="dark"] .cv-page {
 html[data-theme="dark"] .cv-action--ghost {
   background: rgba(255, 255, 255, 0.08);
   border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 4px 14px -6px rgba(0, 0, 0, 0.45);
   color: #d8dde3 !important;
 }
 
@@ -756,6 +757,14 @@ html[data-theme="dark"] .cv-sheet--v2 {
 
 html[data-theme="dark"] .cv-arrow-list strong {
   color: var(--cv-ink);
+}
+
+@media screen and (max-width: 760px) {
+  html[data-theme="dark"] .cv-edu-row,
+  html[data-theme="dark"] .cv-qr-box {
+    background: rgba(255, 255, 255, 0.045);
+    border-color: rgba(255, 255, 255, 0.09);
+  }
 }
 
 @media print {
