@@ -20,7 +20,7 @@ main:
     url: "/#services"
 
   - title: "CV"
-    url: "/cv/"
+    url: "/cv-en/"
 
 main_zh:
   - title: "动态"

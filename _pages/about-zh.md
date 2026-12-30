@@ -15,43 +15,42 @@ stylesheets:
   - /assets/css/home.css
 ---
 
-<div class="status-banner status-banner--apply" aria-label="个人简介">
-  <span class="status-banner__icon" aria-hidden="true">🎓</span>
-  <div class="status-banner__body">
-    <div class="status-banner__top">
-      <span class="status-banner__badge">个人简介</span>
-      <span class="status-banner__season">CQUPT · M.S.</span>
-    </div>
-    <div class="status-banner__main">郑健康 · 重庆邮电大学计算机科学与技术学术型硕士</div>
-    <div class="status-banner__meta">导师为<strong><a class="profile-person-link" href="https://faculty.cqupt.edu.cn/lengjiaxu/zh_CN/index.htm">冷佳旭副教授</a></strong>，隶属于<strong><a class="profile-person-link" href="https://faculty.xidian.edu.cn/GXB/zh_CN/index.htm">高新波教授</a></strong>团队，并在重庆脑与智能科学中心担任科研助理。</div>
+<section class="hero-card" aria-label="个人简介">
+  <div class="hero-card__eyebrow"><span class="hero-card__dot" aria-hidden="true"></span>CQUPT · M.S. · CIBI Research Assistant</div>
+  <h1 class="hero-card__title">重庆邮电大学 · 计算机科学与技术学术型硕士</h1>
+  <p class="hero-card__affiliation">导师为<strong><a class="profile-person-link" href="https://faculty.cqupt.edu.cn/lengjiaxu/zh_CN/index.htm">冷佳旭副教授</a></strong>，隶属于<strong><a class="profile-person-link" href="https://faculty.xidian.edu.cn/GXB/zh_CN/index.htm">高新波教授</a></strong>团队，并在重庆脑与智能科学中心担任科研助理。</p>
+  <div class="hero-card__divider" aria-hidden="true"></div>
+  <p class="hero-card__bio">我的硕士阶段研究致力于推动视频异常分析从传统检测走向推理驱动的异常理解，并探索多模态大语言模型在视频理解中的应用；博士阶段计划聚焦于<strong>高光谱三维视觉</strong>，特别是<strong>高光谱新视角合成</strong>方向（文献整理：<a href="https://lemonzjk.github.io/3D-HSI-Timeline/" target="_blank" rel="noopener">3D-HSI-Timeline</a>，持续更新中）。目前正在申请 <strong>2027 Fall 博士研究生项目</strong>，欢迎交流科研问题或探讨合作机会。</p>
+  <div class="research-tags" aria-label="研究兴趣">
+    <span class="research-tag research-tag--blue">视频异常理解</span>
+    <span class="research-tag research-tag--green">多模态大模型</span>
+    <span class="research-tag research-tag--purple">高光谱三维视觉</span>
+    <span class="research-tag research-tag--gold">高光谱新视角合成</span>
+  </div>
+</section>
+
+<h2 id="news" data-en="NEWS">动态</h2>
+<div class="news-box">
+  <ul class="news-list">
+    <li><span class="news-date">2026.10</span><span class="news-icon" aria-hidden="true">🏆</span><span class="news-text">获硕士研究生国家奖学金。</span></li>
+    <li><span class="news-date">2026.07</span><span class="news-icon" aria-hidden="true">🎉</span><span class="news-text">第一作者论文被 <strong>IEEE TMM</strong> 录用，研究免训练视频异常检测中的不确定性引导层级检索。</span></li>
+    <li><span class="news-date">2026.06</span><span class="news-icon" aria-hidden="true">🚀</span><span class="news-text">获批 2026 年重庆市研究生科研创新项目。</span></li>
+    <li><span class="news-date">2026.05</span><span class="news-icon" aria-hidden="true">🎉</span><span class="news-text">学生第一作者论文被 <strong>ICML 2026</strong> 录用，研究面向视频异常推理的语言化相对策略优化。</span></li>
+    <li><span class="news-date">2026.04</span><span class="news-icon" aria-hidden="true">🎉</span><span class="news-text">合作论文被 <strong>ICMR 2026</strong> 录用，研究低光照视频异常检测中的检索引导上下文推理。</span></li>
+    <li class="news-item--extra"><span class="news-date">2025.12</span><span class="news-icon" aria-hidden="true">🏆</span><span class="news-text">获第二十二届“华为杯”中国研究生数学建模竞赛三等奖。</span></li>
+    <li class="news-item--extra"><span class="news-date">2025.10</span><span class="news-icon" aria-hidden="true">🏆</span><span class="news-text">获重庆邮电大学硕士研究生一等学业奖学金。</span></li>
+    <li class="news-item--extra"><span class="news-date">2025.09</span><span class="news-icon" aria-hidden="true">🎉</span><span class="news-text">合作论文被 <strong>IEEE TPAMI</strong> 录用，研究双曲视觉语言引导的双空间视频暴力检测（<em>PiercingEye</em>）。</span></li>
+    <li class="news-item--extra"><span class="news-date">2025.09</span><span class="news-icon" aria-hidden="true">🎉</span><span class="news-text">合作论文被 <strong>NeurIPS D&amp;B 2025</strong> 录用，提出面向航拍异常理解的推理中心基准（<em>A2Seek</em>）。</span></li>
+  </ul>
+  <div class="news-box__footer">
+    <button class="news-toggle" type="button" aria-expanded="false" data-more-label="展开全部 9 条动态" data-less-label="收起早期动态">
+      <span>展开全部 9 条动态</span>
+      <svg class="news-toggle__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+    </button>
   </div>
 </div>
 
-我的硕士阶段研究致力于推动视频异常分析从传统检测走向推理驱动的异常理解，并探索多模态大语言模型在视频理解中的应用；博士阶段计划聚焦于**高光谱三维视觉**，特别是**高光谱新视角合成**方向。目前正在申请 **2027 Fall 博士研究生项目**，欢迎交流科研问题或探讨合作机会。
-
-<div class="research-tags" aria-label="研究兴趣">
-  <span class="research-tag research-tag--blue">视频异常理解</span>
-  <span class="research-tag research-tag--green">多模态大模型</span>
-  <span class="research-tag research-tag--purple">高光谱三维视觉</span>
-  <span class="research-tag research-tag--gold">高光谱新视角合成</span>
-</div>
-
-<h2 id="news">动态</h2>
-<div class="news-box">
-  <ul class="news-list">
-    <li><span class="news-date">2026.10</span><span class="news-dot news-dot--award" aria-hidden="true"></span><span class="news-text">获硕士研究生国家奖学金。</span></li>
-    <li><span class="news-date">2026.07</span><span class="news-dot news-dot--paper" aria-hidden="true"></span><span class="news-text">第一作者论文被 <strong>IEEE TMM</strong> 录用，研究免训练视频异常检测中的不确定性引导层级检索。</span></li>
-    <li><span class="news-date">2026.06</span><span class="news-dot news-dot--award" aria-hidden="true"></span><span class="news-text">获批 2026 年重庆市研究生科研创新项目。</span></li>
-    <li><span class="news-date">2026.05</span><span class="news-dot news-dot--paper" aria-hidden="true"></span><span class="news-text">学生第一作者论文被 <strong>ICML 2026</strong> 录用，研究面向视频异常推理的语言化相对策略优化。</span></li>
-    <li><span class="news-date">2026.04</span><span class="news-dot news-dot--paper" aria-hidden="true"></span><span class="news-text">合作论文被 <strong>ICMR 2026</strong> 录用，研究低光照视频异常检测中的检索引导上下文推理。</span></li>
-    <li><span class="news-date">2025.12</span><span class="news-dot news-dot--award" aria-hidden="true"></span><span class="news-text">获第二十二届“华为杯”中国研究生数学建模竞赛三等奖。</span></li>
-    <li><span class="news-date">2025.10</span><span class="news-dot news-dot--award" aria-hidden="true"></span><span class="news-text">获重庆邮电大学硕士研究生一等学业奖学金。</span></li>
-    <li><span class="news-date">2025.09</span><span class="news-dot news-dot--paper" aria-hidden="true"></span><span class="news-text">合作论文被 <strong>IEEE TPAMI</strong> 录用，研究双曲视觉语言引导的双空间视频暴力检测（<em>PiercingEye</em>）。</span></li>
-    <li><span class="news-date">2025.09</span><span class="news-dot news-dot--paper" aria-hidden="true"></span><span class="news-text">合作论文被 <strong>NeurIPS D&amp;B 2025</strong> 录用，提出面向航拍异常理解的推理中心基准（<em>A2Seek</em>）。</span></li>
-  </ul>
-</div>
-
-<h2 id="experience">经历</h2>
+<h2 id="experience" data-en="EXPERIENCE">经历</h2>
 <div class="experience-container">
   <div class="experience-card">
     <img src="/images/cqupt-mark.png" alt="重庆邮电大学校徽" class="experience-logo">
@@ -78,14 +77,14 @@ stylesheets:
   </div>
 </div>
 
-<h2 id="publications">论文</h2>
+<h2 id="publications" data-en="PUBLICATIONS">论文</h2>
 
 <div class="pub-toolbar">
   <div class="pub-view-switch" role="tablist" aria-label="论文视图切换">
     <button class="pub-button active" type="button" role="tab" aria-selected="true" onclick="filterPublications(event, 'all')">代表论文</button>
     <button class="pub-button" type="button" role="tab" aria-selected="false" onclick="filterPublications(event, 'list')">完整列表 (5)</button>
   </div>
-  <span class="pub-author-note">* 表示共同贡献 · &dagger; 表示通讯作者</span>
+  <span class="pub-author-note">&dagger; 表示通讯作者</span>
 </div>
 
 <div id="core-publications" class="publication-view" data-publication-view="core">
@@ -295,7 +294,7 @@ stylesheets:
 <script src="/assets/js/show_publications.js"></script>
 <script src="/assets/js/pub_media_rotator.js"></script>
 
-<h2 id="projects">项目</h2>
+<h2 id="projects" data-en="PROJECTS">项目</h2>
 <div class="project-card" data-category="project">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
@@ -323,32 +322,108 @@ stylesheets:
   </div>
 </div>
 
-<h2 id="patents">专利</h2>
+<h2 id="patents" data-en="PATENTS">专利</h2>
 
 - *2025.12.04* 一种基于不确定性引导层级检索的环卫视频垃圾检测方法，已受理。冷佳旭，**郑健康**，莫梦竟成，李爽，高新波。
 - *2025.11.03* 面向环卫任务的多模态无人机视频异常检测与决策方法，已受理。冷佳旭，童新阳，莫梦竟成，**郑健康**，高新波。
 
-<h2 id="awards">奖项荣誉</h2>
+<h2 id="awards" data-en="HONORS &amp; AWARDS">奖项荣誉</h2>
 
 - *2026* 国家奖学金。
 - *2025* 重庆邮电大学研究生一等学业奖学金。
 - *2025* 第二十二届“华为杯”中国研究生数学建模竞赛三等奖。
 - *2024* 重庆邮电大学研究生二等学业奖学金。
 
-<h2 id="services">学术服务</h2>
+<h2 id="services" data-en="SERVICES">学术服务与交流</h2>
+<div class="service-exchange-grid">
+  <div class="info-glass-card">
+    <div class="info-glass-card__head">
+      <h3 class="info-glass-card__title">学术服务</h3>
+    </div>
+    <p class="info-glass-card__text">担任 AAAI Conference on Artificial Intelligence 会议审稿人：</p>
+    <div class="service-chips">
+      <span class="service-chip">AAAI 2026</span>
+      <span class="service-chip">AAAI 2027</span>
+    </div>
+  </div>
 
-- 担任 AAAI Conference on Artificial Intelligence 审稿人：AAAI 2026、AAAI 2027。
+  <div id="exchanges" class="info-glass-card">
+    <div class="info-glass-card__head">
+      <h3 class="info-glass-card__title">学术交流</h3>
+    </div>
+    <ul class="info-glass-card__list">
+      <li><span class="service-chip">ICML 2026</span><span>参会并对录用的 LRPO 论文进行 Poster 展示。</span></li>
+      <li><span class="service-chip">VALSE 2026</span><span>关注视觉学习、多模态大模型与三维视觉等方向。</span></li>
+    </ul>
+  </div>
+</div>
 
-<h2 id="exchanges">学术交流</h2>
+<h2 id="skills" data-en="SKILLS">技能</h2>
+<div class="skills-grid">
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">科研能力</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">文献调研</span>
+      <span class="skill-chip">问题分析</span>
+      <span class="skill-chip">方法与实验设计</span>
+      <span class="skill-chip">论文写作</span>
+      <span class="skill-chip">审稿回复与返修</span>
+    </div>
+  </div>
 
-- 参加 ICML 2026，并对录用的 LRPO 论文进行 Poster 展示。
-- 参加 VALSE 2026，关注视觉学习、智能体与具身智能等方向。
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">科研绘图</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">动机图</span>
+      <span class="skill-chip">方法框架图</span>
+      <span class="skill-chip">消融分析图</span>
+      <span class="skill-chip">可视化结果图</span>
+    </div>
+  </div>
 
-<h2 id="skills">技能</h2>
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">多模态大语言模型</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">Qwen-VL</span>
+      <span class="skill-chip">LoRA</span>
+      <span class="skill-chip">GRPO</span>
+      <span class="skill-chip">ModelScope SWIFT</span>
+      <span class="skill-chip">模型微调与偏好优化</span>
+      <span class="skill-chip">推理与部署</span>
+    </div>
+  </div>
 
-- 科研：文献调研、问题分析、方法设计、实验设计、论文写作、审稿意见回复与论文返修。
-- 科研绘图：动机图、方法框架图、消融分析图与可视化结果图。
-- 多模态大语言模型：Qwen-VL、LoRA、GRPO、ModelScope SWIFT、模型微调、偏好优化、推理与部署。
-- 工程：Python、Java、C、C#、Git、Linux、Docker、Spring Boot、Vue、MySQL、Redis 与科研演示系统开发。
-- AI 辅助开发：使用 Codex、Antigravity 和 GitHub Copilot 进行代码编写、重构与效率提升。
-- 英语：CET-6；能够阅读英文论文和技术文档，并进行英文学术论文写作。
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">工程与系统开发</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">Python</span>
+      <span class="skill-chip">Java</span>
+      <span class="skill-chip">C / C#</span>
+      <span class="skill-chip">Spring Boot</span>
+      <span class="skill-chip">Vue</span>
+      <span class="skill-chip">Docker</span>
+      <span class="skill-chip">Linux &amp; Git</span>
+      <span class="skill-chip">MySQL &amp; Redis</span>
+      <span class="skill-chip">科研演示系统</span>
+    </div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">AI 辅助开发</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">Codex</span>
+      <span class="skill-chip">Antigravity</span>
+      <span class="skill-chip">GitHub Copilot</span>
+      <span class="skill-chip">代码编写与重构</span>
+    </div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">英语水平</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">CET-6</span>
+      <span class="skill-chip">英文文献阅读</span>
+      <span class="skill-chip">英文学术论文写作</span>
+    </div>
+  </div>
+</div>

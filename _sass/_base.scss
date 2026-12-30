@@ -305,10 +305,11 @@ nav {
 }
 
 /*
-   Global animation transition
+   Global animation transition (scoped to interactive controls only so theme
+   switching never causes stale color flicker on text, spans, or chips)
    ========================================================================== */
 
-b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a, tr, td, form button, input[type="submit"], .btn, .highlight, .archive__item-teaser {
+a, button, input, form button, input[type="submit"], .btn {
   -webkit-transition: $global-transition;
   transition: $global-transition;
 }

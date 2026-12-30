@@ -18,43 +18,42 @@ redirect_from:
   - /about.html
 ---
 
-<div class="status-banner status-banner--apply" aria-label="About me">
-  <span class="status-banner__icon" aria-hidden="true">🎓</span>
-  <div class="status-banner__body">
-    <div class="status-banner__top">
-      <span class="status-banner__badge">About Me</span>
-      <span class="status-banner__season">CQUPT · M.S.</span>
-    </div>
-    <div class="status-banner__main">Jiankang Zheng · M.S. Student in Computer Science at CQUPT</div>
-    <div class="status-banner__meta">Advised by <strong><a class="profile-person-link" href="https://faculty.cqupt.edu.cn/lengjiaxu/en/index.htm">Assoc. Prof. Jiaxu Leng</a></strong> in <strong><a class="profile-person-link" href="https://faculty.xidian.edu.cn/GXB/en/index.htm">Prof. Xinbo Gao</a></strong>'s team; Research Assistant at Chongqing Institute of Brain and Intelligence (CIBI).</div>
+<section class="hero-card" aria-label="About me">
+  <div class="hero-card__eyebrow"><span class="hero-card__dot" aria-hidden="true"></span>CQUPT · M.S. · CIBI Research Assistant</div>
+  <h1 class="hero-card__title">M.S. Student in Computer Science at CQUPT</h1>
+  <p class="hero-card__affiliation">Advised by <strong><a class="profile-person-link" href="https://faculty.cqupt.edu.cn/lengjiaxu/en/index.htm">Assoc. Prof. Jiaxu Leng</a></strong> in <strong><a class="profile-person-link" href="https://faculty.xidian.edu.cn/GXB/en/index.htm">Prof. Xinbo Gao</a></strong>'s team; Research Assistant at Chongqing Institute of Brain and Intelligence (CIBI).</p>
+  <div class="hero-card__divider" aria-hidden="true"></div>
+  <p class="hero-card__bio">My M.S. research aims to advance video anomaly analysis from conventional detection toward reasoning-driven anomaly understanding with multimodal large language models, while for my Ph.D. I plan to explore <strong>3D hyperspectral vision</strong>, particularly <strong>hyperspectral novel view synthesis</strong> (survey: <a href="https://lemonzjk.github.io/3D-HSI-Timeline/" target="_blank" rel="noopener">3D-HSI-Timeline</a>, continuously updated). I am applying for <strong>2027 Fall Ph.D. programs</strong> and welcome research discussions or collaborations.</p>
+  <div class="research-tags" aria-label="Research interests">
+    <span class="research-tag research-tag--blue">Video Anomaly Understanding</span>
+    <span class="research-tag research-tag--green">Multimodal LLMs</span>
+    <span class="research-tag research-tag--purple">3D Hyperspectral Vision</span>
+    <span class="research-tag research-tag--gold">Hyperspectral Novel View Synthesis</span>
+  </div>
+</section>
+
+<h2 id="news" data-en="01">News</h2>
+<div class="news-box">
+  <ul class="news-list">
+    <li><span class="news-date">2026.10</span><span class="news-icon" aria-hidden="true">🏆</span><span class="news-text">Awarded the National Scholarship for Graduate Students.</span></li>
+    <li><span class="news-date">2026.07</span><span class="news-icon" aria-hidden="true">🎉</span><span class="news-text">First-author paper accepted by <strong>IEEE TMM</strong> on uncertainty-guided hierarchical retrieval for training-free video anomaly detection.</span></li>
+    <li><span class="news-date">2026.06</span><span class="news-icon" aria-hidden="true">🚀</span><span class="news-text">Awarded the 2026 Chongqing Graduate Student Research Innovation Project.</span></li>
+    <li><span class="news-date">2026.05</span><span class="news-icon" aria-hidden="true">🎉</span><span class="news-text">Student first-author paper accepted by <strong>ICML 2026</strong> on linguistic relative policy optimization for video anomaly reasoning.</span></li>
+    <li><span class="news-date">2026.04</span><span class="news-icon" aria-hidden="true">🎉</span><span class="news-text">Co-authored paper accepted by <strong>ICMR 2026</strong> on retrieval-guided contextual inference for low-light video anomaly detection.</span></li>
+    <li class="news-item--extra"><span class="news-date">2025.12</span><span class="news-icon" aria-hidden="true">🏆</span><span class="news-text">Awarded Third Prize in the 22nd Huawei Cup China Post-Graduate Mathematical Contest in Modeling.</span></li>
+    <li class="news-item--extra"><span class="news-date">2025.10</span><span class="news-icon" aria-hidden="true">🏆</span><span class="news-text">Awarded the First-Class Graduate Academic Scholarship at CQUPT.</span></li>
+    <li class="news-item--extra"><span class="news-date">2025.09</span><span class="news-icon" aria-hidden="true">🎉</span><span class="news-text">Co-authored paper accepted by <strong>IEEE TPAMI</strong> on dual-space video violence detection with hyperbolic vision-language guidance (<em>PiercingEye</em>).</span></li>
+    <li class="news-item--extra"><span class="news-date">2025.09</span><span class="news-icon" aria-hidden="true">🎉</span><span class="news-text">Co-authored paper accepted by <strong>NeurIPS D&amp;B 2025</strong> on a reasoning-centric benchmark for aerial anomaly understanding (<em>A2Seek</em>).</span></li>
+  </ul>
+  <div class="news-box__footer">
+    <button class="news-toggle" type="button" aria-expanded="false" data-more-label="Show all 9 updates" data-less-label="Show fewer">
+      <span>Show all 9 updates</span>
+      <svg class="news-toggle__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+    </button>
   </div>
 </div>
 
-My M.S. research aims to advance video anomaly analysis from conventional detection toward reasoning-driven anomaly understanding with multimodal large language models, while for my Ph.D. I plan to explore **3D hyperspectral vision**, particularly **hyperspectral novel view synthesis**. I am applying for **2027 Fall Ph.D. programs** and welcome research discussions or collaborations.
-
-<div class="research-tags" aria-label="Research interests">
-  <span class="research-tag research-tag--blue">Video Anomaly Understanding</span>
-  <span class="research-tag research-tag--green">Multimodal LLMs</span>
-  <span class="research-tag research-tag--purple">3D Hyperspectral Vision</span>
-  <span class="research-tag research-tag--gold">Hyperspectral Novel View Synthesis</span>
-</div>
-
-<h2 id="news">News</h2>
-<div class="news-box">
-  <ul class="news-list">
-    <li><span class="news-date">2026.10</span><span class="news-dot news-dot--award" aria-hidden="true"></span><span class="news-text">Awarded the National Scholarship for Graduate Students.</span></li>
-    <li><span class="news-date">2026.07</span><span class="news-dot news-dot--paper" aria-hidden="true"></span><span class="news-text">First-author paper accepted by <strong>IEEE TMM</strong> on uncertainty-guided hierarchical retrieval for training-free video anomaly detection.</span></li>
-    <li><span class="news-date">2026.06</span><span class="news-dot news-dot--award" aria-hidden="true"></span><span class="news-text">Awarded the 2026 Chongqing Graduate Student Research Innovation Project.</span></li>
-    <li><span class="news-date">2026.05</span><span class="news-dot news-dot--paper" aria-hidden="true"></span><span class="news-text">Student first-author paper accepted by <strong>ICML 2026</strong> on linguistic relative policy optimization for video anomaly reasoning.</span></li>
-    <li><span class="news-date">2026.04</span><span class="news-dot news-dot--paper" aria-hidden="true"></span><span class="news-text">Co-authored paper accepted by <strong>ICMR 2026</strong> on retrieval-guided contextual inference for low-light video anomaly detection.</span></li>
-    <li><span class="news-date">2025.12</span><span class="news-dot news-dot--award" aria-hidden="true"></span><span class="news-text">Awarded Third Prize in the 22nd Huawei Cup China Post-Graduate Mathematical Contest in Modeling.</span></li>
-    <li><span class="news-date">2025.10</span><span class="news-dot news-dot--award" aria-hidden="true"></span><span class="news-text">Awarded the First-Class Graduate Academic Scholarship at CQUPT.</span></li>
-    <li><span class="news-date">2025.09</span><span class="news-dot news-dot--paper" aria-hidden="true"></span><span class="news-text">Co-authored paper accepted by <strong>IEEE TPAMI</strong> on dual-space video violence detection with hyperbolic vision-language guidance (<em>PiercingEye</em>).</span></li>
-    <li><span class="news-date">2025.09</span><span class="news-dot news-dot--paper" aria-hidden="true"></span><span class="news-text">Co-authored paper accepted by <strong>NeurIPS D&amp;B 2025</strong> on a reasoning-centric benchmark for aerial anomaly understanding (<em>A2Seek</em>).</span></li>
-  </ul>
-</div>
-
-<h2 id="experience">Experience</h2>
+<h2 id="experience" data-en="02">Experience</h2>
 
 <div class="experience-container">
   <div class="experience-card">
@@ -82,14 +81,14 @@ My M.S. research aims to advance video anomaly analysis from conventional detect
   </div>
 </div>
 
-<h2 id="publications">Publications</h2>
+<h2 id="publications" data-en="03">Publications</h2>
 
 <div class="pub-toolbar">
   <div class="pub-view-switch" role="tablist" aria-label="Publication view">
     <button class="pub-button active" type="button" role="tab" aria-selected="true" onclick="filterPublications(event, 'all')">Core Publications</button>
     <button class="pub-button" type="button" role="tab" aria-selected="false" onclick="filterPublications(event, 'list')">Full List (5)</button>
   </div>
-  <span class="pub-author-note">* equal contribution · &dagger; corresponding author</span>
+  <span class="pub-author-note">&dagger; corresponding author</span>
 </div>
 
 <div id="core-publications" class="publication-view" data-publication-view="core">
@@ -299,7 +298,7 @@ My M.S. research aims to advance video anomaly analysis from conventional detect
 <script src="/assets/js/show_publications.js"></script>
 <script src="/assets/js/pub_media_rotator.js"></script>
 
-<h2 id="projects">Projects</h2>
+<h2 id="projects" data-en="04">Projects</h2>
 <div class="project-card" data-category="project">
   <div class="pub-card-layout">
     <div class="pub-media-rotator pub-card-media" data-interval="4000">
@@ -327,32 +326,108 @@ My M.S. research aims to advance video anomaly analysis from conventional detect
   </div>
 </div>
 
-<h2 id="patents">Patents</h2>
+<h2 id="patents" data-en="05">Patents</h2>
 
 - *2025.12.04* Uncertainty-Guided Hierarchical Retrieval for Sanitation Video Garbage Detection, accepted. Jiaxu Leng, **Jiankang Zheng**, Mengjingcheng Mo, Shuang Li, and Xinbo Gao.
 - *2025.11.03* Multimodal UAV Video Anomaly Detection and Decision Method for Sanitation Tasks, accepted. Jiaxu Leng, Xinyang Tong, Mengjingcheng Mo, **Jiankang Zheng**, and Xinbo Gao.
 
-<h2 id="awards">Honors &amp; Awards</h2>
+<h2 id="awards" data-en="06">Honors &amp; Awards</h2>
 
 - *2026* National Scholarship, Ministry of Education of China.
 - *2025* First-Class Graduate Academic Scholarship, Chongqing University of Posts and Telecommunications.
 - *2025* Third Prize, 22nd Huawei Cup China Post-Graduate Mathematical Contest in Modeling.
 - *2024* Second-Class Graduate Academic Scholarship, Chongqing University of Posts and Telecommunications.
 
-<h2 id="services">Academic Services</h2>
+<h2 id="services" data-en="07">Services &amp; Exchanges</h2>
+<div class="service-exchange-grid">
+  <div class="info-glass-card">
+    <div class="info-glass-card__head">
+      <h3 class="info-glass-card__title">Academic Services</h3>
+    </div>
+    <p class="info-glass-card__text">Reviewer for AAAI Conference on Artificial Intelligence:</p>
+    <div class="service-chips">
+      <span class="service-chip">AAAI 2026</span>
+      <span class="service-chip">AAAI 2027</span>
+    </div>
+  </div>
 
-- Reviewer for AAAI Conference on Artificial Intelligence: AAAI 2026 and AAAI 2027.
+  <div id="exchanges" class="info-glass-card">
+    <div class="info-glass-card__head">
+      <h3 class="info-glass-card__title">Academic Exchanges</h3>
+    </div>
+    <ul class="info-glass-card__list">
+      <li><span class="service-chip">ICML 2026</span><span>Attended and presented a poster for the accepted LRPO paper.</span></li>
+      <li><span class="service-chip">VALSE 2026</span><span>Focusing on visual learning, multimodal large models, and 3D vision.</span></li>
+    </ul>
+  </div>
+</div>
 
-<h2 id="exchanges">Academic Exchanges</h2>
+<h2 id="skills" data-en="08">Skills</h2>
+<div class="skills-grid">
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">Research</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">Literature Review</span>
+      <span class="skill-chip">Problem Analysis</span>
+      <span class="skill-chip">Method &amp; Experiment Design</span>
+      <span class="skill-chip">Paper Writing</span>
+      <span class="skill-chip">Rebuttal &amp; Revision</span>
+    </div>
+  </div>
 
-- Attended ICML 2026 and presented a poster for the accepted LRPO paper.
-- Attended VALSE 2026, focusing on visual learning, agents, and embodied intelligence.
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">Scientific Visualization</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">Motivation Figures</span>
+      <span class="skill-chip">Method Diagrams</span>
+      <span class="skill-chip">Ablation Plots</span>
+      <span class="skill-chip">Qualitative Visuals</span>
+    </div>
+  </div>
 
-<h2 id="skills">Skills</h2>
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">Multimodal LLMs</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">Qwen-VL</span>
+      <span class="skill-chip">LoRA</span>
+      <span class="skill-chip">GRPO</span>
+      <span class="skill-chip">ModelScope SWIFT</span>
+      <span class="skill-chip">Fine-Tuning &amp; Preference Opt.</span>
+      <span class="skill-chip">Inference &amp; Deployment</span>
+    </div>
+  </div>
 
-- Research: literature review, problem analysis, method design, experiment design, paper writing, rebuttal, and revision.
-- Scientific visualization: motivation figures, method diagrams, ablation analysis figures, and qualitative visualization.
-- Multimodal large language models: Qwen-VL, LoRA, GRPO, ModelScope SWIFT, fine-tuning, preference optimization, inference, and deployment.
-- Engineering: Python, Java, C, C#, Git, Linux, Docker, Spring Boot, Vue, MySQL, Redis, and research demo system development.
-- AI-assisted development: Codex, Antigravity, and GitHub Copilot for coding, refactoring, and productivity improvement.
-- English: CET-6; reading English papers and technical documentation; academic paper writing.
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">Engineering &amp; Systems</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">Python</span>
+      <span class="skill-chip">Java</span>
+      <span class="skill-chip">C / C#</span>
+      <span class="skill-chip">Spring Boot</span>
+      <span class="skill-chip">Vue</span>
+      <span class="skill-chip">Docker</span>
+      <span class="skill-chip">Linux &amp; Git</span>
+      <span class="skill-chip">MySQL &amp; Redis</span>
+      <span class="skill-chip">Research Demo Systems</span>
+    </div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">AI-Assisted Development</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">Codex</span>
+      <span class="skill-chip">Antigravity</span>
+      <span class="skill-chip">GitHub Copilot</span>
+      <span class="skill-chip">Coding &amp; Refactoring</span>
+    </div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-card__head"><h3 class="skill-card__title">English</h3></div>
+    <div class="skill-chips">
+      <span class="skill-chip">CET-6</span>
+      <span class="skill-chip">Technical Reading</span>
+      <span class="skill-chip">Academic Writing</span>
+    </div>
+  </div>
+</div>

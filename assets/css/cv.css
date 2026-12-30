@@ -738,8 +738,9 @@
 }
 
 .cv-sheet--en.cv-sheet--v2 .cv-edu-row {
-  font-size: 8.65pt;
-  grid-template-columns: 1.78fr 0.56fr 1.18fr 1.48fr 1.22fr;
+  font-size: 8.35pt;
+  gap: 5px;
+  grid-template-columns: 2.08fr 0.48fr 1.26fr 1.42fr 1.22fr;
 }
 
 .cv-edu-muted {
@@ -1017,7 +1018,9 @@
   }
 
   .cv-sheet--en.cv-sheet--v2 .cv-edu-row {
-    grid-template-columns: 1.78fr 0.56fr 1.18fr 1.48fr 1.22fr !important;
+    font-size: 8.35pt !important;
+    gap: 5px !important;
+    grid-template-columns: 2.08fr 0.48fr 1.26fr 1.42fr 1.22fr !important;
   }
 
   .cv-other-pubs-row {

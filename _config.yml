@@ -6,7 +6,7 @@ description              : &description "Academic homepage of Jiankang Zheng (�
 url                      : "https://lemonzjk.github.io"
 baseurl                  : ""
 repository               : "lemonzjk/lemonzjk.github.io"
-asset_version            : "20261229-cv-v013b"
+asset_version            : "20261230-tahoe-v5"
 
 author:
   avatar           : "/assets/avatar-ai-selected.png"
@@ -14,8 +14,8 @@ author:
   name_zh          : "郑健康"
   pronouns         : "M.S. Student"
   pronouns_zh      : "硕士研究生"
-  bio              : "2027 Fall Ph.D. Applicant · Video Anomaly Understanding"
-  bio_zh           : "2027 Fall 博士申请者 · 视频异常理解"
+  bio              : "Computer Science & Technology · Video Anomaly Understanding"
+  bio_zh           : "计算机科学与技术 · 视频异常理解"
   location         : "Chongqing, China"
   location_zh      : "重庆，中国"
   employer         : "CQUPT"

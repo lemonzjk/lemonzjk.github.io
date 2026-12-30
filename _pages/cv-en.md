@@ -52,7 +52,7 @@ stylesheets:
         <span class="cv-edu-dates">2024.09 - 2027.06 (Exp.)</span>
       </div>
       <div class="cv-edu-row">
-        <span class="cv-edu-muted">Hebei Univ. of Aerospace Eng.</span>
+        <span class="cv-edu-muted">Hebei Univ. of Aeronautics &amp; Astronautics</span>
         <span class="cv-edu-muted">B.Eng.</span>
         <span class="cv-edu-muted">Software Engineering</span>
         <span class="cv-edu-muted">GPA 3.40/4.00 · Rank 29/149</span>
